@@ -13,7 +13,7 @@ const R = JSON.parse(readFileSync(p('data/robots.json'), 'utf8'));
 const V = JSON.parse(readFileSync(p('data/visuals.json'), 'utf8'));
 const FAQ = JSON.parse(readFileSync(p('data/faq.json'), 'utf8'));
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const STATUS = { prototype: 'Prototype', pilot: 'Pilots / early production', preorder: 'Preorder', shipping: 'On sale' };
+const STATUS = { prototype: 'Prototype', pilot: 'Pilot', preorder: 'Preorder', shipping: 'On sale' };
 const MOVE = r => r.mobilityLabel || (r.mobility === 'wheels' ? 'Wheels' : 'Legs');
 const FUT = JSON.parse(readFileSync(p('data/futures.json'), 'utf8'));
 const UNV = JSON.parse(readFileSync(p('data/unverified.json'), 'utf8'));

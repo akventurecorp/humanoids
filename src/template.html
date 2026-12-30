@@ -300,6 +300,11 @@ section{position:relative}
 .srcs li:target{color:var(--nink);background:rgba(127,227,255,.1)}
 .srcs a{color:var(--nink)}
 .disc{font-size:.84rem;color:var(--nmuted);max-width:56rem}
+.vfy p{margin:0 0 1.1rem}
+.vfy h3{font-family:var(--mono);font-weight:400;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--warm);margin:1.3rem 0 .5rem}
+.vfy-st{display:grid;grid-template-columns:max-content 1fr;gap:.3rem 1rem;margin:0}
+.vfy-st dt{color:var(--nink);font-weight:600}.vfy-st dd{margin:0}
+.vfy-un{margin:0 0 2rem;padding-left:1.1rem;display:grid;gap:.4rem}.vfy-un b{color:var(--nink);font-weight:600}
 footer{padding:3rem 0 4rem;border-top:1px solid rgba(255,255,255,.1);font-size:.85rem;color:var(--nmuted)}
 footer a{color:var(--nink)}
 .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
@@ -529,7 +534,24 @@ footer a{color:var(--nink)}
 
 <section class="sources" id="sources" aria-labelledby="src-h">
   <div class="wrap"><p class="kick mono">Sources</p><h2 id="src-h">Where the facts <em>come from</em>.</h2>
-    <p class="disc">Facts were checked against these public pages on or before {{TODAY}}. When a maker had not published a figure, the guide says "not disclosed". Status labels: <b>On sale</b> means units are sold, rented or delivered to customers; <b>Preorder</b> means orders or deposits are open; <b>Pilots / early production</b> means trials with named partners or production for the maker's own use; <b>Prototype</b> means shown but not yet deployed. Things we could not verify: {{UNVERIFIED}}</p>
+    <div class="disc vfy">
+      <p>Facts checked against public sources up to 30 Dec 2026. If a maker hasn't published a number, we say "not disclosed".</p>
+      <h3 class="mono">Status</h3>
+      <dl class="vfy-st">
+        <dt>On sale</dt><dd>customers can buy, rent or receive it.</dd>
+        <dt>Preorder</dt><dd>orders or deposits are open.</dd>
+        <dt>Pilot</dt><dd>in trials with partners or the maker's own factories.</dd>
+        <dt>Prototype</dt><dd>shown, not yet in use.</dd>
+      </dl>
+      <h3 class="mono">Still unconfirmed</h3>
+      <ul class="vfy-un">
+        <li><b>Specs:</b> Tesla Optimus and XPENG IRON publish no height or weight. Digit shows Digit 5 specs; Apollo shows 2023 specs.</li>
+        <li><b>Conflicting figures:</b> weight for EngineAI T800, Galbot G1 and LimX Oli; size for UBTECH Walker S2 (we use the manual); small height differences for Unitree G1 and H2.</li>
+        <li><b>Deployments:</b> no confirmed paying-customer deliveries for 1X NEO. Unconfirmed counts or timing for Atlas at Hyundai, HMND 01 at Schaeffler, Galbot G1 (company figures) and Unitree H2 deliveries. No named care sites for Fourier GR-3, and no named customers for EngineAI T800.</li>
+        <li><b>Prices:</b> no official price for AGIBOT A2; reports conflict for LimX Oli.</li>
+        <li><b>Design:</b> Hexagon AEON's wheeled legs come from one source. Body colours follow the infographic, since most makers don't publish them.</li>
+      </ul>
+    </div>
     <ol class="srcs">
 {{SOURCES}}
     </ol>
