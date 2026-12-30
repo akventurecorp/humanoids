@@ -35,4 +35,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://akventurecorp.github.io/humanoids2027/sitemap.xml
+Sitemap: https://akventurecorp.github.io/humanoids/sitemap.xml

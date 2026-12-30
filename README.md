@@ -2,7 +2,7 @@
 
 A field guide to 17 real humanoid robots, and a clearly labelled, speculative look at where they might go next.
 
-**Live site:** https://akventurecorp.github.io/humanoids2027/
+**Live site:** https://akventurecorp.github.io/humanoids/
 
 A companion to [Grounded 2027](https://akventurecorp.github.io/grounded2027/). It is part of the [AKV observatory](https://akventurecorp.github.io/).
 

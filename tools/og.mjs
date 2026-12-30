@@ -21,5 +21,5 @@ h1 span{color:#7d1528;font-weight:800}
 .g{position:absolute;left:0;right:0;bottom:45px;height:2px;background:rgba(29,23,20,.25)}
 .b{position:absolute;bottom:14px;left:0;right:0;text-align:center;font:400 14px "JetBrains Mono Variable",monospace;letter-spacing:.2em;color:#5b5048}
 </style><div class="k">A FIELD GUIDE TO 17 REAL ROBOTS · AND THEIR FUTURE</div><h1>HUMANOIDS <span>2027</span></h1><div class="rule"></div>
-<div class="g"></div><div class="row">${figs}</div><div class="b">AKVENTURECORP.GITHUB.IO/HUMANOIDS2027</div>`);
+<div class="g"></div><div class="row">${figs}</div><div class="b">AKVENTURECORP.GITHUB.IO/HUMANOIDS</div>`);
 console.log('wrote', out);

@@ -7,7 +7,7 @@ import { figure, human } from './figure.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const p = x => join(root, x);
-const BASE = 'https://akventurecorp.github.io/humanoids2027/';
+const BASE = 'https://akventurecorp.github.io/humanoids/';
 const today = new Date().toISOString().slice(0, 10);
 const R = JSON.parse(readFileSync(p('data/robots.json'), 'utf8'));
 const V = JSON.parse(readFileSync(p('data/visuals.json'), 'utf8'));
