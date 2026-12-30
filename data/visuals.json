@@ -1,0 +1,19 @@
+{
+ "neo":     {"h":165,"build":0.95,"shell":"#e6dccd","shell2":"#ddd2c1","joint":"#cfc3b1","pelvis":"#d8ccba","hand":"#d5c9b7","foot":"#cfc3b1","face":"#141214","head":"oval","eyes":"none","knit":true,"soft":true,"eye":"#ffcf9a"},
+ "a2":      {"h":169,"build":1.05,"shell":"#d9dce1","shell2":"#a9adb4","joint":"#3a3c42","chest":"#eef0f3","face":"#101114","head":"oval","eyes":"dots","eye":"#9fd8ff","thighPlate":true,"accent":"#c4c8ce"},
+ "digit":   {"h":175,"build":0.9,"shell":"#8b8f96","shell2":"#5d6168","joint":"#2b2d31","torso":"#1fa596","chest":"#27b7a6","face":"#0e1113","head":"box","eyes":"screen","legs":"digit","eye":"#8ff3ff","claw":true,"headScale":0.1},
+ "apollo":  {"h":173,"build":1.05,"shell":"#f2efe8","shell2":"#d9d6cf","joint":"#4a4c52","pelvis":"#4a4c52","face":"#111216","head":"helmet","eyes":"bar","eye":"#ffffff","chest":"#f8f6f1","thighPlate":true,"accent":"#cfccc4"},
+ "atlas":   {"h":175,"build":1.12,"shell":"#5d6066","shell2":"#45484d","joint":"#26282c","chest":"#6c7077","face":"#121316","head":"disc","eyes":"ring","eye":"#7fd6ff","headScale":0.115},
+ "figure03":{"h":168,"build":0.95,"shell":"#9d9a96","shell2":"#8b8884","joint":"#6e6b67","pelvis":"#7c7975","hand":"#4a4846","face":"#0b0b0d","head":"oval","eyes":"none","soft":true,"knit":true},
+ "gr3":     {"h":165,"build":0.95,"shell":"#eeeeec","shell2":"#c9cacc","joint":"#3b3d42","chest":"#f6f6f4","face":"#111215","head":"oval","eyes":"none","thighPlate":true,"accent":"#d7d8da","eye":"#ffd9a8"},
+ "optimus": {"h":173,"build":1,"shell":"#2c2a28","shell2":"#6f5434","joint":"#1b1a19","torso":"#262422","chest":"#3a332c","shinColor":"#7a5c38","foreColor":"#7a5c38","face":"#070707","head":"oval","eyes":"none","stripe":"#a07a48","accent":"#8a6a40","thighPlate":true},
+ "walkers2":{"h":176,"build":1.05,"shell":"#f1f1ef","shell2":"#2d2f33","joint":"#25272b","chest":"#fbfbfa","abs":"#2d2f33","face":"#0e0f12","head":"oval","eyes":"dots","eye":"#8fd2ff","shinColor":"#2d2f33"},
+ "g1":      {"h":132,"build":1.05,"shell":"#c9ccd1","shell2":"#9a9ea6","joint":"#2f3136","chest":"#d8dbdf","face":"#121316","head":"oval","eyes":"dots","eye":"#9be7ff","headScale":0.14,"ears":true},
+ "h2":      {"h":182,"build":1.02,"shell":"#c9ccd1","shell2":"#8f949b","joint":"#2f3136","chest":"#dcdfe3","face":"#101114","head":"oval","eyes":"none","thighPlate":true,"accent":"#b3b7bd"},
+ "iron":    {"h":178,"build":0.98,"shell":"#ecebe8","shell2":"#3b3d42","joint":"#2c2e32","chest":"#f4f3f0","pelvis":"#3b3d42","face":"#0e0f12","head":"oval","eyes":"none","shinColor":"#d9d8d4"},
+ "aeon":    {"h":165,"build":1,"shell":"#e5e6e8","shell2":"#a4a8ae","joint":"#34363b","chest":"#f0f1f2","face":"#14161a","head":"visor","eyes":"dots","eye":"#6fd0ff","legs":"wheel-legs","headScale":0.12},
+ "hmnd01":  {"h":175,"build":1.02,"shell":"#4f5257","shell2":"#3c3f44","joint":"#222327","chest":"#5d6066","face":"#0d0e10","head":"oval","eyes":"none","thighPlate":true,"accent":"#6a6e74"},
+ "t800":    {"h":173,"build":1.15,"shell":"#3a3c40","shell2":"#2a2c30","joint":"#18191b","chest":"#46494e","abs":"#2a2c30","face":"#0b0c0e","head":"oval","eyes":"dots","eye":"#5fc8ff","thighPlate":true,"accent":"#4a4d52"},
+ "galbot":  {"h":173,"build":0.95,"shell":"#eeeeec","shell2":"#cfd0d2","joint":"#3a3c40","chest":"#f8f8f6","face":"#121316","head":"visor","eyes":"bar","eye":"#9fe4ff","legs":"column"},
+ "oli":     {"h":165,"build":0.95,"shell":"#eeeeec","shell2":"#bfc1c4","joint":"#3a3c40","chest":"#f6f6f4","face":"#111215","head":"oval","eyes":"none","thighPlate":true,"accent":"#d0d1d3","eye":"#ffd9a8"}
+}

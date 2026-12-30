@@ -1,0 +1,932 @@
+[
+ {
+  "id": "neo",
+  "name": "NEO",
+  "maker": "1X Technologies",
+  "country": "Norway / USA",
+  "height": "5 ft 6 in (about 168 cm)",
+  "weight": "66 lb (about 30 kg)",
+  "mobility": "legs",
+  "purpose": [
+   "home"
+  ],
+  "status": "preorder",
+  "statusNote": "Preorders opened 28 Oct 2025 at $20,000 (or $499/month subscription); 1X opened its Hayward, California factory in Apr 2026 and says first deliveries in 2026 go to Friends & Family of the 1X team, with wider deliveries following in preorder order.",
+  "price": "US$20,000, or US$499 a month",
+  "pilots": "",
+  "summary": "NEO is a bipedal humanoid robot from 1X Technologies built for household chores. It went on preorder in October 2025, and 1X plans to deliver first in the US in 2026 and expand to other markets from 2027.",
+  "sources": [
+   {
+    "title": "NEO",
+    "publisher": "1X Technologies",
+    "url": "https://www.1x.tech/neo",
+    "date": "2026"
+   },
+   {
+    "title": "NEO Home Robot - Order Today",
+    "publisher": "1X Technologies",
+    "url": "https://1x.tech/discover/neo-home-robot",
+    "date": "2026"
+   },
+   {
+    "title": "1X Technologies",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/1X_Technologies",
+    "date": "2026"
+   },
+   {
+    "title": "1X to deliver humanoid household robot Neo to US customers in 2026",
+    "publisher": "heise online",
+    "url": "https://heise.de/-11287205",
+    "date": "2026"
+   }
+  ],
+  "countryKey": "USA",
+  "drawH": 168,
+  "makerShort": "1X",
+  "shortName": "NEO",
+  "fullName": "1X NEO"
+ },
+ {
+  "id": "a2",
+  "name": "AGIBOT A2",
+  "maker": "AgiBot (Zhiyuan Robotics)",
+  "country": "China",
+  "height": "169 cm",
+  "weight": "about 69 kg",
+  "mobility": "legs",
+  "purpose": [
+   "service"
+  ],
+  "status": "shipping",
+  "statusNote": "AgiBot showed the A2 series at CES in January 2026 for guided presentations and showrooms; the A2 Ultra is sold on a quote basis through AgiBot's store and resellers.",
+  "price": "not disclosed (sold on quote)",
+  "pilots": "",
+  "summary": "The AGIBOT A2 (A2 Ultra) is a full-size, 40-DoF bipedal humanoid from Shanghai-based AgiBot, aimed at reception, guiding, brand-ambassador and performance roles. It has a facial expression screen, 3D LiDAR and autonomous navigation.",
+  "sources": [
+   {
+    "title": "AGIBOT A2 Ultra",
+    "publisher": "AgiBot",
+    "url": "https://agibot.com/products/A2_Ultra",
+    "date": "2026"
+   },
+   {
+    "title": "AGIBOT's 15,000th Robot Rolls Off the Production Line",
+    "publisher": "AgiBot",
+    "url": "https://agibot.com/article/231/detail/82.html",
+    "date": "2026-06-28"
+   },
+   {
+    "title": "AGIBOT at CES 2026 (press release)",
+    "publisher": "DIGITIMES",
+    "url": "https://www.digitimes.com/news/a20260106PR202.html?chid=9",
+    "date": "2026-01-07"
+   },
+   {
+    "title": "AgiBot A2 Ultra Humanoid Robot",
+    "publisher": "RobotShop",
+    "url": "https://ca.robotshop.com/products/agibot-a2-ultra-humanoid-robot",
+    "date": "2026"
+   }
+  ],
+  "drawH": 169,
+  "makerShort": "AGIBOT",
+  "shortName": "A2",
+  "fullName": "AGIBOT A2",
+  "countryKey": "China"
+ },
+ {
+  "id": "digit",
+  "name": "Digit",
+  "maker": "Agility Robotics",
+  "country": "USA",
+  "height": "181 cm (5 ft 11 in), Digit 5",
+  "weight": "129 kg (284 lb), Digit 5",
+  "mobility": "legs",
+  "purpose": [
+   "logistics",
+   "factory"
+  ],
+  "status": "shipping",
+  "statusNote": "Digit 4 has been commercially deployed under a robots-as-a-service deal at GXO since Jun 2024 (expanded to two more GXO US sites in Nov 2026); the redesigned Digit 5, unveiled Sep 2026, is due for early access in H1 2027 and general availability by end of 2027.",
+  "price": "not disclosed",
+  "pilots": "GXO (commercial RaaS, Georgia, plus Statesville NC and Lebanon TN from early 2027), Schaeffler, Toyota Motor Manufacturing Canada, Amazon, Mercado Libre; AGCO pilot planned for 2027 in Hesston, Kansas.",
+  "summary": "Digit is a bipedal humanoid from Oregon-based Agility Robotics, built to move totes and other materials in warehouses and factories. Digit 4 is in paid commercial use, and the larger Digit 5 is planned to reach customers in 2027.",
+  "sources": [
+   {
+    "title": "Agility Robotics debuts Digit 5 humanoid robot for cooperatively safe work at scale",
+    "publisher": "Robotics 24/7",
+    "url": "https://www.robotics247.com/article/agility-robotics-debuts-digit-5-humanoid-robot-for-cooperatively-safe-work-at-scale/Agility_Robotics",
+    "date": "2026-09-15"
+   },
+   {
+    "title": "Agility Robotics says more than 30 companies considering Digit humanoid robot",
+    "publisher": "Robotics & Automation News",
+    "url": "https://roboticsandautomationnews.com/2026/11/02/agility-robotics-says-more-than-30-companies-considering-digit-humanoid-robot/106595/",
+    "date": "2026-11-02"
+   },
+   {
+    "title": "Agility's Digit humanoid lands its first official job (GXO)",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/?p=2802542",
+    "date": "2024-06-27"
+   },
+   {
+    "title": "Digit - Solution",
+    "publisher": "Agility Robotics",
+    "url": "https://agilityrobotics.com/solution",
+    "date": "2026"
+   }
+  ],
+  "drawH": 181,
+  "makerShort": "Agility Robotics",
+  "shortName": "Digit",
+  "fullName": "Agility Robotics Digit",
+  "countryKey": "USA"
+ },
+ {
+  "id": "apollo",
+  "name": "Apollo",
+  "maker": "Apptronik",
+  "country": "USA",
+  "height": "5 ft 8 in (about 173 cm)",
+  "weight": "160 lb (about 73 kg)",
+  "mobility": "legs",
+  "purpose": [
+   "factory",
+   "logistics"
+  ],
+  "status": "pilot",
+  "statusNote": "Apollo has been piloted at Mercedes-Benz plants since Mar 2024 and completed a GXO US warehouse pilot in 2026; in Nov 2026 GXO signed a letter of intent for expanded trials from 2027, with a possible path to up to 1,000 robots over four years.",
+  "price": "not disclosed",
+  "pilots": "Mercedes-Benz (since Mar 2024), GXO Logistics (proof of concept 2024, pilot 2026, LOI Nov 2026).",
+  "summary": "Apollo is a general-purpose humanoid from Austin, Texas-based Apptronik, developed with NASA support and aimed at factory and warehouse work such as case picking and trailer unloading. It can be built with legs or as a mounted torso, and it is in pilot use with Mercedes-Benz and GXO.",
+  "sources": [
+   {
+    "title": "Industrial Productivity (Apptronik Apollo)",
+    "publisher": "NASA Spinoff",
+    "url": "https://spinoff.nasa.gov/node/11613",
+    "date": "2026-01-06"
+   },
+   {
+    "title": "This is Apptronik's humanoid robot, Apollo",
+    "publisher": "Apptronik (reprint of TechCrunch)",
+    "url": "https://apptronik.com/news-collection/this-is-apptroniks-humanoid-robot-apollo",
+    "date": "2023-08"
+   },
+   {
+    "title": "GXO could deploy 1,000 Apptronik humanoid robots over four years",
+    "publisher": "DC Velocity",
+    "url": "https://www.dcvelocity.com/material-handling/robotics/gxo-could-deploy-1000-apptronik-humanoid-robots-over-four-years",
+    "date": "2026-11-12"
+   }
+  ],
+  "drawH": 173,
+  "makerShort": "Apptronik",
+  "shortName": "Apollo",
+  "fullName": "Apptronik Apollo",
+  "countryKey": "USA"
+ },
+ {
+  "id": "atlas",
+  "name": "Atlas (electric, production version)",
+  "maker": "Boston Dynamics",
+  "country": "USA",
+  "height": "1.9 m",
+  "weight": "90 kg",
+  "mobility": "legs",
+  "purpose": [
+   "factory"
+  ],
+  "status": "pilot",
+  "statusNote": "The production Atlas was unveiled at CES in Jan 2026, with manufacturing starting immediately and all 2026 units committed to Hyundai and Google DeepMind; teleoperated Atlas robots are being trained at Hyundai's RMAC in Georgia (opened Sep 2026), ahead of plant deployment planned from 2028.",
+  "price": "not disclosed",
+  "pilots": "Hyundai Motor Group (Robotics Metaplant Application Center, Metaplant America, Georgia), Google DeepMind (AI partner, receiving units).",
+  "summary": "The production electric Atlas is a 56-DoF industrial humanoid that can lift up to 50 kg and swap its own batteries. Boston Dynamics began building it in 2026 for Hyundai factories and Google DeepMind, and Hyundai plans parts-sequencing work at Metaplant America from 2028.",
+  "sources": [
+   {
+    "title": "Atlas Spec Sheet",
+    "publisher": "Boston Dynamics",
+    "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+    "date": "2026-01"
+   },
+   {
+    "title": "CES 2026: Boston Dynamics unveils new Atlas humanoid robot",
+    "publisher": "Robotics 24/7",
+    "url": "https://www.robotics247.com/article/ces-2026-boston-dynamics-unveils-new-atlas-humanoid-robot/manufacturing",
+    "date": "2026-01-07"
+   },
+   {
+    "title": "Hyundai Revealed Boston Dynamics' Next-Gen Humanoid Robots",
+    "publisher": "BGR",
+    "url": "https://bgr.com/2071680/hyundai-reveal-next-gen-robot-boston-dynamics-robot-atlas",
+    "date": "2026-01-14"
+   },
+   {
+    "title": "Boston Dynamics begins robot testing at Metaplant",
+    "publisher": "Interesting Engineering",
+    "url": "https://interestingengineering.com/ai-robotics/boston-dynamics-begins-robot-testing-metaplant",
+    "date": "2026-09-28"
+   },
+   {
+    "title": "Boston Dynamics unveils production-ready version of Atlas robot at CES 2026",
+    "publisher": "Engadget",
+    "url": "https://engadget.com/big-tech/boston-dynamics-unveils-production-ready-version-of-atlas-robot-at-ces-2026-234047882.html",
+    "date": "2026-01-08"
+   }
+  ],
+  "drawH": 190,
+  "makerShort": "Boston Dynamics",
+  "shortName": "Atlas",
+  "fullName": "Boston Dynamics Atlas",
+  "countryKey": "USA"
+ },
+ {
+  "id": "figure03",
+  "name": "Figure 03",
+  "maker": "Figure AI",
+  "country": "USA",
+  "height": "5 ft 8 in (about 173 cm)",
+  "weight": "61 kg",
+  "mobility": "legs",
+  "purpose": [
+   "home",
+   "factory",
+   "general"
+  ],
+  "status": "pilot",
+  "statusNote": "Figure 03 was unveiled on 9 Oct 2025 and, as of 30 Jun 2026, was working in a parts-sequencing logistics workflow at BMW Group Plant Spartanburg; no consumer home sale date has been announced.",
+  "price": "not disclosed",
+  "pilots": "BMW Group Plant Spartanburg, South Carolina (Hall 52 logistics sequencing, 2026); its predecessor Figure 02 helped build 30,000+ BMW X3s there.",
+  "summary": "Figure 03 is the third-generation humanoid from San Jose, California-based Figure AI, designed for its Helix vision-language-action AI, for homes, and for high-volume manufacturing at its BotQ plant. It runs about 5 hours, carries a 20 kg payload and charges wirelessly through its feet.",
+  "sources": [
+   {
+    "title": "Figure 03 specs",
+    "publisher": "Figure AI",
+    "url": "https://www.figure.ai/figure",
+    "date": "2026"
+   },
+   {
+    "title": "Introducing Figure 03",
+    "publisher": "Figure AI",
+    "url": "https://www.figure.ai/news/introducing-figure-03",
+    "date": "2025-10-09"
+   },
+   {
+    "title": "F.03 Arrives at BMW",
+    "publisher": "Figure AI",
+    "url": "https://www.figure.ai/news/f-03-at-bmw",
+    "date": "2026-06-30"
+   },
+   {
+    "title": "Humanoid robot Figure 03 cleans houses, does laundry and delivers packages",
+    "publisher": "designboom",
+    "url": "https://www.designboom.com/technology/humanoid-robot-figure-03-clean-houses-do-laundry-deliver-packages-real-person-10-09-2025/",
+    "date": "2025-10-09"
+   }
+  ],
+  "drawH": 173,
+  "makerShort": "Figure",
+  "shortName": "03",
+  "fullName": "Figure 03",
+  "countryKey": "USA"
+ },
+ {
+  "id": "gr3",
+  "name": "GR-3",
+  "maker": "Fourier",
+  "country": "China",
+  "height": "165 cm",
+  "weight": "71 kg",
+  "mobility": "legs",
+  "purpose": [
+   "care"
+  ],
+  "status": "shipping",
+  "statusNote": "Unveiled in August 2025 as Fourier's first full-size \"Care-bot\" and shown at CES in January 2026; in 2026 it was listed for sale through a third-party distributor, but no named care-home or clinic deployments had been published.",
+  "price": "not disclosed",
+  "pilots": "",
+  "summary": "GR-3 is a 165 cm, 71 kg legged humanoid from Shanghai-based Fourier, presented as a companion and care robot for settings such as eldercare and rehabilitation. Fourier says future assistive functions include mobility support, health monitoring and rehabilitation.",
+  "sources": [
+   {
+    "title": "Meet GR-3: Beyond Function, Designed to Care - Fourier to Unveil Its First Care-Centric Humanoid",
+    "publisher": "Fourier via PR Newswire",
+    "url": "https://www.prnewswire.com/apac/news-releases/meet-gr-3-beyond-function-designed-to-care-fourier-to-unveil-its-first-care-centric-humanoid-302523213.html",
+    "date": "2025-08-06"
+   },
+   {
+    "title": "Fourier Makes CES Debut With GR-3, a Next-Generation Care-Focused Humanoid Robot",
+    "publisher": "Fourier via PR Newswire",
+    "url": "https://www.prnewswire.com/news-releases/fourier-makes-ces-debut-with-gr-3-a-next-generation-care-focused-humanoid-robot-302654579.html",
+    "date": "2026-01-06"
+   },
+   {
+    "title": "Fourier Intelligence unveils the Care-bot GR-3, its first full-sized companion humanoid robot",
+    "publisher": "TechNode",
+    "url": "https://technode.com/2025/08/07/fourier-intelligence-unveils-the-care-bot-gr-3-its-first-full-sized-companion-humanoid-robot/",
+    "date": "2025-08-07"
+   },
+   {
+    "title": "Fourier GR3 Humanoid Robot Care-Bot (distributor listing)",
+    "publisher": "RBTX (igus)",
+    "url": "https://rbtx.de/en-GB/components/humanoid/fourier-gr3-humanoid-robot-care-bot",
+    "date": "2026"
+   },
+   {
+    "title": "Fourier (company)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fourier_(company)",
+    "date": "2026"
+   },
+   {
+    "title": "Fourier GR-3 Humanoid Robot",
+    "publisher": "TechEBlog",
+    "url": "https://www.techeblog.com/fourier-gr-3-humanoid-robot/",
+    "date": "2025-08"
+   }
+  ],
+  "drawH": 165,
+  "makerShort": "Fourier",
+  "shortName": "GR-3",
+  "fullName": "Fourier GR-3",
+  "countryKey": "China"
+ },
+ {
+  "id": "optimus",
+  "name": "Optimus (Gen 3 / V3)",
+  "maker": "Tesla",
+  "country": "USA",
+  "height": "not disclosed",
+  "weight": "not disclosed",
+  "mobility": "legs",
+  "purpose": [
+   "factory",
+   "general"
+  ],
+  "status": "pilot",
+  "statusNote": "Tesla said in its Q3 2026 update (Oct 2026) that it had started early production of production-standard Optimus robots on a Fremont line commissioned for 1M units/year, but as of December 2026 the V3 design had not been publicly unveiled and external sales are not expected before about the end of 2027.",
+  "price": "not disclosed",
+  "pilots": "",
+  "summary": "Optimus is Tesla's general-purpose bipedal humanoid, which Tesla says will first do repetitive or dangerous industrial work before any home use. Tesla began early production on a Fremont line in late 2026, though the third-generation design had not been publicly revealed by year-end.",
+  "sources": [
+   {
+    "title": "Tesla Officially Begins Optimus Robot Production; Demo Coming Soon",
+    "publisher": "Not a Tesla App",
+    "url": "https://notateslaapp.com/news/4866/tesla-officially-begins-optimus-robot-production",
+    "date": "2026-10-22"
+   },
+   {
+    "title": "Tesla starts Optimus production in Fremont, says 20,000 robots a week is about a year away",
+    "publisher": "Drive Tesla Canada",
+    "url": "https://driveteslacanada.ca/news/tesla-optimus-production-fremont-20000-week/",
+    "date": "2026-10-21"
+   },
+   {
+    "title": "Musk Says Optimus Will Have a 'Great Hand' No Demo Robot Has. Optimus V3 Is Already 8 Months Late",
+    "publisher": "TIKR",
+    "url": "https://www.tikr.com/blog/musk-says-optimus-will-have-a-great-hand-no-demo-robot-has-optimus-v3-is-already-8-months-late",
+    "date": "2026-12-07"
+   },
+   {
+    "title": "Tesla Optimus Gen 3 / Humanoids Summit",
+    "publisher": "Tesla North",
+    "url": "https://teslanorth.com/2026/12/04/tesla-optimus-gen-3-humanoids-summit/",
+    "date": "2026-12-04"
+   },
+   {
+    "title": "Tesla China says Optimus V3 'about to be unveiled'",
+    "publisher": "Teslarati",
+    "url": "https://www.teslarati.com/tesla-china-focus-optimus-v3-humanoid-robot",
+    "date": "2026-02-02"
+   },
+   {
+    "title": "Tesla's Optimus Gen 2 robot",
+    "publisher": "New Atlas",
+    "url": "https://newatlas.com/robotics/tesla-optimus-gen-2-robot/",
+    "date": "2023-12-12"
+   },
+   {
+    "title": "Tesla, Inc.",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+    "date": "2026"
+   }
+  ],
+  "makerShort": "Tesla",
+  "shortName": "Optimus",
+  "fullName": "Tesla Optimus",
+  "countryKey": "USA"
+ },
+ {
+  "id": "walkers2",
+  "name": "Walker S2",
+  "maker": "UBTECH Robotics",
+  "country": "China",
+  "height": "176 cm",
+  "weight": "70 kg (without hands)",
+  "mobility": "legs",
+  "purpose": [
+   "factory",
+   "logistics"
+  ],
+  "status": "shipping",
+  "statusNote": "UBTECH began mass production and delivery of Walker S2 in November 2025; it reported 921 full-size humanoids (all models) sold in the first half of 2026, and targets 10,000 full-size humanoids produced in 2026.",
+  "price": "not disclosed",
+  "pilots": "Airbus bought a Walker S2 in early 2026 for aviation-manufacturing trials; UBTECH lists collaborators including BYD, Geely Auto, FAW-Volkswagen Qingdao, Audi FAW, Dongfeng Liuzhou, BAIC New Energy, Foxconn and SF Express.",
+  "summary": "Walker S2 is UBTECH's industrial humanoid for tasks such as box handling, quality inspection, sorting and parts installation, and is the first humanoid UBTECH says can autonomously swap its own battery. UBTECH started mass production and delivery in November 2025 and reported Walker-series orders above 800 million yuan.",
+  "sources": [
+   {
+    "title": "Walker S2 Product Manual (spec table: 176 cm, 70 kg excl. dexterous hand)",
+    "publisher": "UBTECH",
+    "url": "https://a.storyblok.com/f/298593/x/3ca9617eee/walker-s2-product-manual1011.pdf",
+    "date": "2025-10"
+   },
+   {
+    "title": "UBTECH Humanoid Robot Walker S2 Begins Mass Production and Delivery, with Orders Exceeding 800 Million Yuan",
+    "publisher": "UBTECH via PR Newswire",
+    "url": "https://www.prnewswire.com/apac/news-releases/ubtech-humanoid-robot-walker-s2-begins-mass-production-and-delivery-with-orders-exceeding-800-million-yuan-302616942.html",
+    "date": "2025-11-17"
+   },
+   {
+    "title": "UBTech's full-size humanoid robot revenue jumps 1,445% in H1 2026",
+    "publisher": "KrASIA",
+    "url": "https://kr-asia.com/ubtechs-full-size-humanoid-robot-revenue-jumps-1445-in-h1-2026",
+    "date": "2026-08-28"
+   },
+   {
+    "title": "Working 24/7: Walker S2 robot replaces its own batteries",
+    "publisher": "heise online",
+    "url": "https://heise.de/-10498335",
+    "date": "2025-07-24"
+   },
+   {
+    "title": "Ubtech Robotics Aktie: 1.000 Walker S2 ausgeliefert, Siemens-Partnerschaft",
+    "publisher": "Börse Express",
+    "url": "https://www.boerse-express.com/news/articles/ubtech-robotics-aktie-1000-walker-s2-ausgeliefert-siemens-partnerschaft-931458",
+    "date": "2026-07-23"
+   }
+  ],
+  "drawH": 176,
+  "makerShort": "UBTECH",
+  "shortName": "Walker S2",
+  "fullName": "UBTECH Walker S2",
+  "countryKey": "China"
+ },
+ {
+  "id": "g1",
+  "name": "G1",
+  "maker": "Unitree Robotics",
+  "country": "China",
+  "height": "132 cm",
+  "weight": "about 35 kg (with battery)",
+  "mobility": "legs",
+  "purpose": [
+   "research",
+   "general"
+  ],
+  "status": "shipping",
+  "statusNote": "On sale since 2024; ABI Research (Dec 2026, Unitree-sponsored) estimated about 7,900 G1 units shipped in Q1-Q3 2026, making it Unitree's highest-volume humanoid.",
+  "price": "from US$13,500 (base model)",
+  "pilots": "Sold mainly via distributors to universities, research institutions, developers and enterprises.",
+  "summary": "The G1 is a compact bipedal humanoid from Hangzhou-based Unitree, launched in 2024 at about US$16,000 and now listed from US$13,500. It is widely used as a research and development platform, with the EDU version offering up to 43 degrees of freedom.",
+  "sources": [
+   {
+    "title": "Unitree G1 (official product page)",
+    "publisher": "Unitree Robotics",
+    "url": "https://unitree.com/g1/",
+    "date": "2026"
+   },
+   {
+    "title": "Humanoid robot Unitree G1 costs 16,000 dollars",
+    "publisher": "heise online",
+    "url": "https://heise.de/-9720187",
+    "date": "2024-05-16"
+   },
+   {
+    "title": "Unitree ships 11,200 bipedal humanoids in 2026, setting early pace for the physical AI market",
+    "publisher": "ABI Research",
+    "url": "https://www.abiresearch.com/press/unitree-ships-11200-bipedal-humanoids-in-2026-setting-early-pace-for-the-physical-ai-market",
+    "date": "2026-12-15"
+   },
+   {
+    "title": "Unitree Robotics",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Unitree_Robotics",
+    "date": "2026"
+   }
+  ],
+  "drawH": 132,
+  "makerShort": "Unitree",
+  "shortName": "G1",
+  "fullName": "Unitree G1",
+  "countryKey": "China"
+ },
+ {
+  "id": "h2",
+  "name": "H2",
+  "maker": "Unitree Robotics",
+  "country": "China",
+  "height": "182 cm",
+  "weight": "about 70 kg (with battery)",
+  "mobility": "legs",
+  "purpose": [
+   "research",
+   "factory"
+  ],
+  "status": "preorder",
+  "statusNote": "Unveiled on 20 October 2025 as 'H2 Destiny Awakening' and listed on Unitree's site at US$29,900; resellers took orders in 2026 with phased deliveries scheduled from Q3 2026 (RobotShop, Oct 2026), and an NVIDIA-based H2 Plus research version was announced for late 2026.",
+  "price": "US$29,900 (standard H2)",
+  "pilots": "",
+  "summary": "H2 is Unitree's full-size humanoid, listed at 1820 mm tall and about 70 kg with 31 degrees of freedom, positioned for industrial work scenarios and, in EDU form, research. It is notable among Unitree models for its human-like bionic face.",
+  "sources": [
+   {
+    "title": "Unitree H2 Destiny Awakening (official product page)",
+    "publisher": "Unitree Robotics",
+    "url": "https://www.unitree.com/H2",
+    "date": "2026"
+   },
+   {
+    "title": "Unitree unveils H2 humanoid robot with lifelike design",
+    "publisher": "TechNode",
+    "url": "https://technode.com/2025/10/20/unitree-unveils-h2-humanoid-robot-with-lifelike-design/",
+    "date": "2025-10-20"
+   },
+   {
+    "title": "Unitree H2 Humanoid Robot (reseller listing)",
+    "publisher": "RobotShop",
+    "url": "https://www.robotshop.com/products/unitree-h2-humanoid-robot",
+    "date": "2026-10-14"
+   },
+   {
+    "title": "Unitree Announces H2 Plus, an NVIDIA Isaac GR00T Reference Humanoid Robot for Academic Research",
+    "publisher": "Unitree via PR Newswire",
+    "url": "https://tools.prnewswire.com/en-us/live/20813/release/20260601EN72140",
+    "date": "2026-06-01"
+   },
+   {
+    "title": "Unitree ships 11,200 bipedal humanoids in 2026",
+    "publisher": "ABI Research",
+    "url": "https://www.abiresearch.com/press/unitree-ships-11200-bipedal-humanoids-in-2026-setting-early-pace-for-the-physical-ai-market",
+    "date": "2026-12-15"
+   }
+  ],
+  "drawH": 182,
+  "makerShort": "Unitree",
+  "shortName": "H2",
+  "fullName": "Unitree H2",
+  "countryKey": "China"
+ },
+ {
+  "id": "iron",
+  "name": "IRON (next-generation)",
+  "maker": "XPENG",
+  "country": "China",
+  "height": "not disclosed",
+  "weight": "not disclosed",
+  "mobility": "legs",
+  "purpose": [
+   "service",
+   "factory"
+  ],
+  "status": "prototype",
+  "statusNote": "Unveiled at XPENG AI Day on 5 November 2025; the first unit rolled off XPENG's Guangzhou production line in September 2026, and at AI Day 2026 (Nov 2026) XPENG said hardware mass production starts January 2027, with sales-assistant training in its stores in Q1 2027 and official public release in Q2 2027.",
+  "price": "not disclosed",
+  "pilots": "Initial deployment planned in XPENG's own stores and campuses (guides, receptionists, sales assistants); Baosteel named as ecosystem partner for industrial inspection trials.",
+  "summary": "IRON is XPENG's human-proportioned humanoid robot, rebuilt in 2025 with a bionic spine, artificial muscles, flexible skin and three in-house Turing AI chips. XPENG plans first use in its own retail stores before broader commercial release in 2027.",
+  "sources": [
+   {
+    "title": "IRON, the First General-Purpose Humanoid Robot, Rolls Off XPENG's New Production Line",
+    "publisher": "XPENG",
+    "url": "https://xpeng.com/news/01a080371029a057bc8e8a02a2c6012b",
+    "date": "2026-09-08"
+   },
+   {
+    "title": "Chinese EV maker XPENG unveils Next-Gen IRON humanoid",
+    "publisher": "CGTN",
+    "url": "https://news.cgtn.com/news/2025-11-06/Chinese-EV-maker-XPENG-unveils-Next-Gen-IRON-humanoid-1I5gaZuUKTS/index.html",
+    "date": "2025-11-06"
+   },
+   {
+    "title": "XPENG unveils next-generation humanoid robot IRON, to begin mass production by end of 2026",
+    "publisher": "SMM (metal.com)",
+    "url": "https://news.metal.com/en/newscontent/103608547",
+    "date": "2025-11-06"
+   },
+   {
+    "title": "Xpeng AI Day: new AI model powering robots, robotaxis and flying cars",
+    "publisher": "Electrek",
+    "url": "https://electrek.co/2025/11/05/xpeng-ai-day-new-ai-model-powering-robots-robotaxis-and-flying-cars/",
+    "date": "2025-11-05"
+   },
+   {
+    "title": "XPeng IRON humanoid robot production line",
+    "publisher": "Electrek",
+    "url": "https://electrek.co/2026/09/07/xpeng-iron-humanoid-robot-production-line/",
+    "date": "2026-09-07"
+   },
+   {
+    "title": "Xpeng ramps up physical AI push at 2026 AI Day",
+    "publisher": "CnEVPost",
+    "url": "https://cnevpost.com/2026/11/25/xpeng-ramps-up-physical-ai-push-2026-ai-day/",
+    "date": "2026-11-25"
+   }
+  ],
+  "makerShort": "XPENG",
+  "shortName": "IRON",
+  "fullName": "XPENG IRON",
+  "countryKey": "China"
+ },
+ {
+  "id": "aeon",
+  "name": "AEON",
+  "maker": "Hexagon",
+  "country": "Sweden / Switzerland",
+  "height": "165 cm",
+  "weight": "60 kg",
+  "mobility": "wheels",
+  "purpose": [
+   "factory",
+   "logistics",
+   "inspection"
+  ],
+  "status": "pilot",
+  "statusNote": "After 2025 pilots with Schaeffler and Pilatus, Hexagon and Schaeffler announced on 22 April 2026 a plan to deploy at least 1,000 AEON units by 2032, with rollout to further applications such as part inspection starting at the end of 2026.",
+  "price": "not disclosed",
+  "pilots": "Schaeffler (pilot in 2025; at least 1,000 units planned by 2032), Pilatus (pilot announced June 2025).",
+  "summary": "AEON is an industrial humanoid that Hexagon unveiled on 17 June 2025 at Hexagon LIVE Global. It is aimed at machine tending, part inspection, manipulation and reality capture, moves on wheels, and swaps its own battery so it can keep working.",
+  "sources": [
+   {
+    "title": "AEON product page (specs: height 165cm, weight 60kg, 34 DoF, top speed 2.4 m/s)",
+    "publisher": "Hexagon Robotics",
+    "url": "https://robotics.hexagon.com/product/",
+    "date": "2026"
+   },
+   {
+    "title": "Hexagon launches AEON, a humanoid built for industry (press release, Stockholm dateline)",
+    "publisher": "Hexagon via Cision/AAP",
+    "url": "https://www.aap.com.au/aapreleases/cision20250617ae09503",
+    "date": "2025-06-17"
+   },
+   {
+    "title": "Hexagon Robotics and Schaeffler deploy a fleet of AEON humanoids",
+    "publisher": "Hexagon Robotics",
+    "url": "https://robotics.hexagon.com/hexagon-robotics-and-schaeffler-deploy-a-fleet-of-aeon-humanoids/",
+    "date": "2026-04-22"
+   },
+   {
+    "title": "Hexagon Robotics' AEON wins the iF DESIGN AWARD 2026",
+    "publisher": "Hexagon Robotics",
+    "url": "https://robotics.hexagon.com/?p=619",
+    "date": "2026-02-25"
+   },
+   {
+    "title": "Hexagon Taps NVIDIA Robotics and AI Software to Build and Deploy AEON, a New Humanoid",
+    "publisher": "NVIDIA Blog",
+    "url": "https://blogs.nvidia.com/blog/hexagon-robotics-ai-software-aeon-humanoid",
+    "date": "2025-06-17"
+   },
+   {
+    "title": "Hexagon rolls out a wheel-footed bipedal humanoid for manufacturing",
+    "publisher": "Association for Advancing Automation (automate.org)",
+    "url": "https://www.automate.org/robotics/industry-insights/hexagon-rolls-out-a-wheel-footed-bipedal-humanoid-for-manufacturing",
+    "date": "2025"
+   }
+  ],
+  "countryKey": "Sweden",
+  "drawH": 165,
+  "makerShort": "Hexagon",
+  "shortName": "AEON",
+  "fullName": "Hexagon AEON"
+ },
+ {
+  "id": "hmnd01",
+  "name": "HMND 01 Alpha",
+  "maker": "Humanoid (SKL Robotics)",
+  "country": "United Kingdom",
+  "height": "wheeled 220 cm; bipedal 179 cm",
+  "weight": "wheeled 300 kg; bipedal 90 kg",
+  "mobility": "wheels legs",
+  "purpose": [
+   "factory",
+   "logistics",
+   "research"
+  ],
+  "status": "pilot",
+  "statusNote": "The wheeled Alpha completed a Siemens factory trial in Erlangen in January 2026. On 23 December 2026 Reuters reported that deployment at two Schaeffler plants in Germany is expected to begin in January 2027, while Humanoid's May 2026 plan targeted go-live before the end of 2026. The bipedal Alpha is listed as 'Early Access'.",
+  "price": "not disclosed",
+  "pilots": "Siemens (Erlangen factory trial, January 2026), Schaeffler (partnership January 2026; deployment agreement May 2026).",
+  "summary": "HMND 01 Alpha is a general-purpose humanoid from London-based startup Humanoid, founded in 2024. It comes in a wheeled industrial version and a bipedal version aimed at research and future home and service use. The wheeled model has been trialled in Siemens and Schaeffler logistics work.",
+  "sources": [
+   {
+    "title": "HMND 01 Alpha Wheeled product page",
+    "publisher": "Humanoid (SKL Robotics Ltd)",
+    "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+    "date": "2026"
+   },
+   {
+    "title": "HMND 01 Alpha Bipedal product page",
+    "publisher": "Humanoid (SKL Robotics Ltd)",
+    "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+    "date": "2026"
+   },
+   {
+    "title": "Siemens and Nvidia trial a humanoid robot at Erlangen factory",
+    "publisher": "The Next Web",
+    "url": "https://thenextweb.com/news/siemens-nvidia-humanoid-robot-erlangen-factory-trial",
+    "date": "2026-04-20"
+   },
+   {
+    "title": "Humanoid signs major deal to deploy wheeled robots at Schaeffler factories",
+    "publisher": "Emirates 24|7",
+    "url": "https://www.emirates247.com/technology/humanoid-signs-major-deal-to-deploy-wheeled-robots-at-schaeffler-factories/1587",
+    "date": "2026-05-13"
+   },
+   {
+    "title": "Humanoid / Schaeffler factory robot trials (citing Reuters, 23 Dec 2026)",
+    "publisher": "XenoSpectrum",
+    "url": "https://xenospectrum.com/en/humanoid-schaeffler-factory-robot-trials/",
+    "date": "2026-12-25"
+   },
+   {
+    "title": "Artem Sokolov, Founder of Humanoid - Interview Series",
+    "publisher": "Unite.AI",
+    "url": "https://www.unite.ai/artem-sokolov-founder-of-humanoid-interview-series",
+    "date": "2025-06-03"
+   }
+  ],
+  "drawH": 179,
+  "mobilityLabel": "Wheels or legs (two versions)",
+  "makerShort": "Humanoid",
+  "shortName": "HMND 01 Alpha",
+  "fullName": "Humanoid HMND 01 Alpha",
+  "countryKey": "United Kingdom"
+ },
+ {
+  "id": "t800",
+  "name": "T800",
+  "maker": "EngineAI",
+  "country": "China",
+  "height": "173 cm",
+  "weight": "83 kg+ (current product page; 75 kg quoted at launch)",
+  "mobility": "legs",
+  "purpose": [
+   "factory",
+   "logistics",
+   "service"
+  ],
+  "status": "shipping",
+  "statusNote": "On 29 May 2026 EngineAI announced that the first batch of T800 robots had rolled off the line at its new Shenzhen manufacturing base, marking the start of mass delivery.",
+  "price": "from RMB 180,000 (launch price, December 2025)",
+  "pilots": "",
+  "summary": "The T800 is a full-size bipedal humanoid from Shenzhen-based EngineAI, unveiled in December 2025 and sold through JD.com. EngineAI markets it for industrial, logistics and commercial-service work, and began mass delivery from its Shenzhen factory in May 2026.",
+  "sources": [
+   {
+    "title": "ENGINEAI T800 product page",
+    "publisher": "EngineAI",
+    "url": "https://en.engineai.com.cn/product-t800",
+    "date": "2026"
+   },
+   {
+    "title": "EngineAI launches Shenzhen intelligent manufacturing base as first batch of T800 humanoid robots roll off the production line to begin mass delivery",
+    "publisher": "PR Newswire",
+    "url": "https://www.prnewswire.com/il/news-releases/engineai-launches-shenzhen-intelligent-manufacturing-base-as-first-batch-of-t800-humanoid-robots-roll-off-the-production-line-to-begin-mass-delivery-302785446.html",
+    "date": "2026-05-29"
+   },
+   {
+    "title": "EngineAI taking orders for 'worker robot'",
+    "publisher": "Shenzhen Development and Reform Commission",
+    "url": "https://drc.sz.gov.cn/ywb/szxw/ztbd/content/post_12533344.html",
+    "date": "2025-12-05"
+   },
+   {
+    "title": "EngineAI T800 humanoid",
+    "publisher": "New Atlas",
+    "url": "https://newatlas.com/ai-humanoids/engineai-t800-humanoid/",
+    "date": "2025-12-23"
+   },
+   {
+    "title": "EngineAI unveils T800 humanoid robot",
+    "publisher": "Global Times",
+    "url": "https://www.globaltimes.cn/page/202512/1349581.shtml",
+    "date": "2025-12-02"
+   }
+  ],
+  "drawH": 173,
+  "makerShort": "EngineAI",
+  "shortName": "T800",
+  "fullName": "EngineAI T800",
+  "countryKey": "China"
+ },
+ {
+  "id": "galbot",
+  "name": "Galbot G1",
+  "maker": "Galbot",
+  "country": "China",
+  "height": "up to 173 cm (adjustable lift)",
+  "weight": "92.5 kg",
+  "mobility": "wheels",
+  "purpose": [
+   "service",
+   "logistics",
+   "factory"
+  ],
+  "status": "shipping",
+  "statusNote": "In September 2026 Galbot G1 entered regular commercial operation in a Shanghai pharmacy. Galbot says its system is deployed in more than 30 Chinese cities at over 100 sites, after receiving what it describes as the first drug-retail licence for a humanoid in Beijing in March 2026.",
+  "price": "not disclosed",
+  "pilots": "Laobaixing Pharmacy (Shanghai, Sept 2026); Beijing Haidian pharmacies (Mar 2026); factory proofs of concept with Mercedes-Benz and Zeekr (reported 2025)",
+  "summary": "The Galbot G1 is a wheeled, two-armed humanoid from Beijing-based Galbot, built to pick, move and place items in retail, warehousing and industrial settings. It is used commercially in automated pharmacies and convenience stores in China.",
+  "sources": [
+   {
+    "title": "Galbot G1 product page (specs)",
+    "publisher": "Galbot",
+    "url": "http://www.galbot.com/g1/",
+    "date": "2026"
+   },
+   {
+    "title": "China's first pharmacy robot goes into service in Beijing",
+    "publisher": "CGTN",
+    "url": "https://news.cgtn.com/news/2026-03-13/China-s-first-pharmacy-robot-goes-into-service-in-Beijing-1LtZ7juLcZ2/p.html",
+    "date": "2026-03-13"
+   },
+   {
+    "title": "24-hour operation, 400 orders a day, 100% accuracy: Galbot robots work alongside pharmacists",
+    "publisher": "The Paper (澎湃新闻)",
+    "url": "https://m.thepaper.cn/newsDetail_forward_34179567",
+    "date": "2026-09-30"
+   },
+   {
+    "title": "Galbot's humanoid robots do the boring stuff, and that's the point",
+    "publisher": "KrASIA (36Kr)",
+    "url": "https://kr-asia.com/galbots-humanoid-robots-do-the-boring-stuff-and-thats-the-point",
+    "date": "2025-07-09"
+   }
+  ],
+  "drawH": 173,
+  "makerShort": "Galbot",
+  "shortName": "G1",
+  "fullName": "Galbot G1",
+  "countryKey": "China"
+ },
+ {
+  "id": "oli",
+  "name": "Oli",
+  "maker": "LimX Dynamics",
+  "country": "China",
+  "height": "165 cm",
+  "weight": "under 55 kg (with battery, per press)",
+  "mobility": "legs",
+  "purpose": [
+   "research",
+   "service",
+   "inspection"
+  ],
+  "status": "shipping",
+  "statusNote": "Launched for order in July 2025 in Lite, EDU and Super versions. As of 4 November 2026 the EDU version was listed in stock at RobotShop, and in July 2026 LimX used Oli to demo its COSA 0.5 agentic OS doing household chores.",
+  "price": "from RMB 158,000 reported at launch (LimX quotes on request)",
+  "pilots": "",
+  "summary": "LimX Oli is a full-size bipedal humanoid from Shenzhen-based LimX Dynamics, launched in July 2025 mainly as a development platform for researchers, developers and integrators. The company also positions it for guidance, inspection and service work.",
+  "sources": [
+   {
+    "title": "LimX Oli product page",
+    "publisher": "LimX Dynamics",
+    "url": "https://www.limxdynamics.com/en/products/oli",
+    "date": "2026"
+   },
+   {
+    "title": "LimX Dynamics launches humanoid robot LimX Oli starting at $21,800",
+    "publisher": "TechNode",
+    "url": "https://technode.com/2025/07/31/limx-dynamics-launches-humanoid-robot-limx-oli-starting-at-21800/",
+    "date": "2025-07-31"
+   },
+   {
+    "title": "LimX Oli: Modular humanoid robot with a large range of motion",
+    "publisher": "heise online",
+    "url": "https://heise.de/-10511488",
+    "date": "2025-08-06"
+   },
+   {
+    "title": "LimX raises $200M to build embodied intelligence humanoid robotics",
+    "publisher": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/02/02/limx-raises-200m-build-embodied-intelligence-humanoid-robotics/",
+    "date": "2026-02-02"
+   },
+   {
+    "title": "LimX Dynamics demos Oli with COSA 0.5",
+    "publisher": "Pandaily",
+    "url": "https://pandaily.com/limx-dynamics-demo-figure-humanoid-jul2026",
+    "date": "2026-07-16"
+   },
+   {
+    "title": "LimX Dynamics Oli EDU Humanoid Robot (retail listing)",
+    "publisher": "RobotShop",
+    "url": "https://www.robotshop.com/products/limx-dynamics-oli-edu-humanoid-robot",
+    "date": "2026-11-04"
+   }
+  ],
+  "drawH": 165,
+  "makerShort": "LimX",
+  "shortName": "Oli",
+  "fullName": "LimX Oli",
+  "countryKey": "China"
+ }
+]
