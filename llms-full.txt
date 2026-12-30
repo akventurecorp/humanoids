@@ -1,0 +1,521 @@
+# Humanoids 2027 (full text)
+
+> Humanoids 2027 is an animated, cited field guide to 17 real humanoid robots shown in the infographic "The Humanoid Army of 2026", and a clearly labelled speculative look at where humanoids may go from 2027 to 2035. It is part of the akventurecorp.github.io observatory and shares the Grounded 2027 theme: living alongside another intelligence while staying grounded. Facts were checked against public sources on or before 2026-12-30; specs a maker has not published are marked "not disclosed". Everything under "Futures" is speculation, not a forecast.
+
+Site: https://akventurecorp.github.io/humanoids/
+
+Publisher: AK Venture Corporation (https://akventurecorp.github.io/). Updated 2026-12-30. Short summary: https://akventurecorp.github.io/humanoids/llms.txt
+
+---
+
+A field guide to the bodies arriving in 2027
+
+# Humanoids 2 0 2 7
+
+Seventeen real humanoid robots, drawn and animated by hand and checked against public sources. Watch them wake up, then follow them from the factory floor into a clearly labelled, speculative future.
+
+## The lineup
+
+- 1X NEO
+- AGIBOT A2
+- Agility Robotics Digit
+- Apptronik Apollo
+- Boston Dynamics Atlas
+- Figure 03
+- Fourier GR-3
+- Tesla Optimus
+- UBTECH Walker S2
+- Unitree G1
+- Unitree H2
+- XPENG IRON
+- Hexagon AEON
+- Humanoid HMND 01 Alpha
+- EngineAI T800
+- Galbot G1
+- LimX Oli
+Hover or tab to say hello · tap a name for its card
+The state of the species, December 2026
+
+## Bodies built to fit our world.
+
+Humanoids are shaped like us for a practical reason: homes, warehouses and cities were built for two hands and a human stride. This guide sets out what is real today: who builds each robot, what it is for, and whether you can buy one. Where a maker has not published a number, we say "not disclosed" rather than guess.
+- 17 humanoids in the lineup
+- 4 home countries of their makers
+- 15 walk on legs
+- 3 roll on wheeled bases
+- 10 on sale or taking orders
+- 83 sources cited
+Field guide · facts as of 2026-12-30
+
+## Seventeen bodies, one by one.
+
+Filter by what they are for, how they move and how close they are to your door. Hover a figure to watch it walk or roll. Numbers in boxes link to sources.
+Showing all 17
+1X Technologies · Norway / USA
+
+### 1X NEO
+
+NEO is a bipedal humanoid robot from 1X Technologies built for household chores. It went on preorder in October 2025, and 1X plans to deliver first in the US in 2026 and expand to other markets from 2027.
+- Height: 5 ft 6 in (about 168 cm)
+- Weight: 66 lb (about 30 kg)
+- Moves on: Legs
+- Built for: Home
+- Price: US$20,000, or US$499 a month
+- Status: Preorder
+Status note Preorders opened 28 Oct 2025 at $20,000 (or $499/month subscription); 1X opened its Hayward, California factory in Apr 2026 and says first deliveries in 2026 go to Friends & Family of the 1X team, with wider deliveries following in preorder order.
+AgiBot (Zhiyuan Robotics) · China
+
+### AGIBOT A2
+
+The AGIBOT A2 (A2 Ultra) is a full-size, 40-DoF bipedal humanoid from Shanghai-based AgiBot, aimed at reception, guiding, brand-ambassador and performance roles. It has a facial expression screen, 3D LiDAR and autonomous navigation.
+- Height: 169 cm
+- Weight: about 69 kg
+- Moves on: Legs
+- Built for: Retail & service
+- Price: not disclosed (sold on quote)
+- Status: On sale
+Status note AgiBot showed the A2 series at CES in January 2026 for guided presentations and showrooms; the A2 Ultra is sold on a quote basis through AgiBot's store and resellers.
+Agility Robotics · USA
+
+### Agility Robotics Digit
+
+Digit is a bipedal humanoid from Oregon-based Agility Robotics, built to move totes and other materials in warehouses and factories. Digit 4 is in paid commercial use, and the larger Digit 5 is planned to reach customers in 2027.
+- Height: 181 cm (5 ft 11 in), Digit 5
+- Weight: 129 kg (284 lb), Digit 5
+- Moves on: Legs
+- Built for: Logistics, Factory
+- Price: not disclosed
+- Status: On sale
+Status note Digit 4 has been commercially deployed under a robots-as-a-service deal at GXO since Jun 2024 (expanded to two more GXO US sites in Nov 2026); the redesigned Digit 5, unveiled Sep 2026, is due for early access in H1 2027 and general availability by end of 2027.
+Deployments GXO (commercial RaaS, Georgia, plus Statesville NC and Lebanon TN from early 2027), Schaeffler, Toyota Motor Manufacturing Canada, Amazon, Mercado Libre; AGCO pilot planned for 2027 in Hesston, Kansas.
+Apptronik · USA
+
+### Apptronik Apollo
+
+Apollo is a general-purpose humanoid from Austin, Texas-based Apptronik, developed with NASA support and aimed at factory and warehouse work such as case picking and trailer unloading. It can be built with legs or as a mounted torso, and it is in pilot use with Mercedes-Benz and GXO.
+- Height: 5 ft 8 in (about 173 cm)
+- Weight: 160 lb (about 73 kg)
+- Moves on: Legs
+- Built for: Factory, Logistics
+- Price: not disclosed
+- Status: Pilot
+Status note Apollo has been piloted at Mercedes-Benz plants since Mar 2024 and completed a GXO US warehouse pilot in 2026; in Nov 2026 GXO signed a letter of intent for expanded trials from 2027, with a possible path to up to 1,000 robots over four years.
+Deployments Mercedes-Benz (since Mar 2024), GXO Logistics (proof of concept 2024, pilot 2026, LOI Nov 2026).
+Boston Dynamics · USA
+
+### Boston Dynamics Atlas
+
+The production electric Atlas is a 56-DoF industrial humanoid that can lift up to 50 kg and swap its own batteries. Boston Dynamics began building it in 2026 for Hyundai factories and Google DeepMind, and Hyundai plans parts-sequencing work at Metaplant America from 2028.
+- Height: 1.9 m
+- Weight: 90 kg
+- Moves on: Legs
+- Built for: Factory
+- Price: not disclosed
+- Status: Pilot
+Status note The production Atlas was unveiled at CES in Jan 2026, with manufacturing starting immediately and all 2026 units committed to Hyundai and Google DeepMind; teleoperated Atlas robots are being trained at Hyundai's RMAC in Georgia (opened Sep 2026), ahead of plant deployment planned from 2028.
+Deployments Hyundai Motor Group (Robotics Metaplant Application Center, Metaplant America, Georgia), Google DeepMind (AI partner, receiving units).
+Figure AI · USA
+
+### Figure 03
+
+Figure 03 is the third-generation humanoid from San Jose, California-based Figure AI, designed for its Helix vision-language-action AI, for homes, and for high-volume manufacturing at its BotQ plant. It runs about 5 hours, carries a 20 kg payload and charges wirelessly through its feet.
+- Height: 5 ft 8 in (about 173 cm)
+- Weight: 61 kg
+- Moves on: Legs
+- Built for: Home, Factory, General purpose
+- Price: not disclosed
+- Status: Pilot
+Status note Figure 03 was unveiled on 9 Oct 2025 and, as of 30 Jun 2026, was working in a parts-sequencing logistics workflow at BMW Group Plant Spartanburg; no consumer home sale date has been announced.
+Deployments BMW Group Plant Spartanburg, South Carolina (Hall 52 logistics sequencing, 2026); its predecessor Figure 02 helped build 30,000+ BMW X3s there.
+Fourier · China
+
+### Fourier GR-3
+
+GR-3 is a 165 cm, 71 kg legged humanoid from Shanghai-based Fourier, presented as a companion and care robot for settings such as eldercare and rehabilitation. Fourier says future assistive functions include mobility support, health monitoring and rehabilitation.
+- Height: 165 cm
+- Weight: 71 kg
+- Moves on: Legs
+- Built for: Care
+- Price: not disclosed
+- Status: On sale
+Status note Unveiled in August 2025 as Fourier's first full-size "Care-bot" and shown at CES in January 2026; in 2026 it was listed for sale through a third-party distributor, but no named care-home or clinic deployments had been published.
+Tesla · USA
+
+### Tesla Optimus
+
+Optimus is Tesla's general-purpose bipedal humanoid, which Tesla says will first do repetitive or dangerous industrial work before any home use. Tesla began early production on a Fremont line in late 2026, though the third-generation design had not been publicly revealed by year-end.
+- Height: not disclosed
+- Weight: not disclosed
+- Moves on: Legs
+- Built for: Factory, General purpose
+- Price: not disclosed
+- Status: Pilot
+Status note Tesla said in its Q3 2026 update (Oct 2026) that it had started early production of production-standard Optimus robots on a Fremont line commissioned for 1M units/year, but as of December 2026 the V3 design had not been publicly unveiled and external sales are not expected before about the end of 2027.
+UBTECH Robotics · China
+
+### UBTECH Walker S2
+
+Walker S2 is UBTECH's industrial humanoid for tasks such as box handling, quality inspection, sorting and parts installation, and is the first humanoid UBTECH says can autonomously swap its own battery. UBTECH started mass production and delivery in November 2025 and reported Walker-series orders above 800 million yuan.
+- Height: 176 cm
+- Weight: 70 kg (without hands)
+- Moves on: Legs
+- Built for: Factory, Logistics
+- Price: not disclosed
+- Status: On sale
+Status note UBTECH began mass production and delivery of Walker S2 in November 2025; it reported 921 full-size humanoids (all models) sold in the first half of 2026, and targets 10,000 full-size humanoids produced in 2026.
+Deployments Airbus bought a Walker S2 in early 2026 for aviation-manufacturing trials; UBTECH lists collaborators including BYD, Geely Auto, FAW-Volkswagen Qingdao, Audi FAW, Dongfeng Liuzhou, BAIC New Energy, Foxconn and SF Express.
+Unitree Robotics · China
+
+### Unitree G1
+
+The G1 is a compact bipedal humanoid from Hangzhou-based Unitree, launched in 2024 at about US$16,000 and now listed from US$13,500. It is widely used as a research and development platform, with the EDU version offering up to 43 degrees of freedom.
+- Height: 132 cm
+- Weight: about 35 kg (with battery)
+- Moves on: Legs
+- Built for: Research, General purpose
+- Price: from US$13,500 (base model)
+- Status: On sale
+Status note On sale since 2024; ABI Research (Dec 2026, Unitree-sponsored) estimated about 7,900 G1 units shipped in Q1-Q3 2026, making it Unitree's highest-volume humanoid.
+Deployments Sold mainly via distributors to universities, research institutions, developers and enterprises.
+Unitree Robotics · China
+
+### Unitree H2
+
+H2 is Unitree's full-size humanoid, listed at 1820 mm tall and about 70 kg with 31 degrees of freedom, positioned for industrial work scenarios and, in EDU form, research. It is notable among Unitree models for its human-like bionic face.
+- Height: 182 cm
+- Weight: about 70 kg (with battery)
+- Moves on: Legs
+- Built for: Research, Factory
+- Price: US$29,900 (standard H2)
+- Status: Preorder
+Status note Unveiled on 20 October 2025 as 'H2 Destiny Awakening' and listed on Unitree's site at US$29,900; resellers took orders in 2026 with phased deliveries scheduled from Q3 2026 (RobotShop, Oct 2026), and an NVIDIA-based H2 Plus research version was announced for late 2026.
+XPENG · China
+
+### XPENG IRON
+
+IRON is XPENG's human-proportioned humanoid robot, rebuilt in 2025 with a bionic spine, artificial muscles, flexible skin and three in-house Turing AI chips. XPENG plans first use in its own retail stores before broader commercial release in 2027.
+- Height: not disclosed
+- Weight: not disclosed
+- Moves on: Legs
+- Built for: Retail & service, Factory
+- Price: not disclosed
+- Status: Prototype
+Status note Unveiled at XPENG AI Day on 5 November 2025; the first unit rolled off XPENG's Guangzhou production line in September 2026, and at AI Day 2026 (Nov 2026) XPENG said hardware mass production starts January 2027, with sales-assistant training in its stores in Q1 2027 and official public release in Q2 2027.
+Deployments Initial deployment planned in XPENG's own stores and campuses (guides, receptionists, sales assistants); Baosteel named as ecosystem partner for industrial inspection trials.
+Hexagon · Sweden / Switzerland
+
+### Hexagon AEON
+
+AEON is an industrial humanoid that Hexagon unveiled on 17 June 2025 at Hexagon LIVE Global. It is aimed at machine tending, part inspection, manipulation and reality capture, moves on wheels, and swaps its own battery so it can keep working.
+- Height: 165 cm
+- Weight: 60 kg
+- Moves on: Wheels
+- Built for: Factory, Logistics, Inspection
+- Price: not disclosed
+- Status: Pilot
+Status note After 2025 pilots with Schaeffler and Pilatus, Hexagon and Schaeffler announced on 22 April 2026 a plan to deploy at least 1,000 AEON units by 2032, with rollout to further applications such as part inspection starting at the end of 2026.
+Deployments Schaeffler (pilot in 2025; at least 1,000 units planned by 2032), Pilatus (pilot announced June 2025).
+Humanoid (SKL Robotics) · United Kingdom
+
+### Humanoid HMND 01 Alpha
+
+HMND 01 Alpha is a general-purpose humanoid from London-based startup Humanoid, founded in 2024. It comes in a wheeled industrial version and a bipedal version aimed at research and future home and service use. The wheeled model has been trialled in Siemens and Schaeffler logistics work.
+- Height: wheeled 220 cm; bipedal 179 cm
+- Weight: wheeled 300 kg; bipedal 90 kg
+- Moves on: Wheels or legs (two versions)
+- Built for: Factory, Logistics, Research
+- Price: not disclosed
+- Status: Pilot
+Status note The wheeled Alpha completed a Siemens factory trial in Erlangen in January 2026. On 23 December 2026 Reuters reported that deployment at two Schaeffler plants in Germany is expected to begin in January 2027, while Humanoid's May 2026 plan targeted go-live before the end of 2026. The bipedal Alpha is listed as 'Early Access'.
+Deployments Siemens (Erlangen factory trial, January 2026), Schaeffler (partnership January 2026; deployment agreement May 2026).
+EngineAI · China
+
+### EngineAI T800
+
+The T800 is a full-size bipedal humanoid from Shenzhen-based EngineAI, unveiled in December 2025 and sold through JD.com. EngineAI markets it for industrial, logistics and commercial-service work, and began mass delivery from its Shenzhen factory in May 2026.
+- Height: 173 cm
+- Weight: 83 kg+ (current product page; 75 kg quoted at launch)
+- Moves on: Legs
+- Built for: Factory, Logistics, Retail & service
+- Price: from RMB 180,000 (launch price, December 2025)
+- Status: On sale
+Status note On 29 May 2026 EngineAI announced that the first batch of T800 robots had rolled off the line at its new Shenzhen manufacturing base, marking the start of mass delivery.
+Galbot · China
+
+### Galbot G1
+
+The Galbot G1 is a wheeled, two-armed humanoid from Beijing-based Galbot, built to pick, move and place items in retail, warehousing and industrial settings. It is used commercially in automated pharmacies and convenience stores in China.
+- Height: up to 173 cm (adjustable lift)
+- Weight: 92.5 kg
+- Moves on: Wheels
+- Built for: Retail & service, Logistics, Factory
+- Price: not disclosed
+- Status: On sale
+Status note In September 2026 Galbot G1 entered regular commercial operation in a Shanghai pharmacy. Galbot says its system is deployed in more than 30 Chinese cities at over 100 sites, after receiving what it describes as the first drug-retail licence for a humanoid in Beijing in March 2026.
+Deployments Laobaixing Pharmacy (Shanghai, Sept 2026); Beijing Haidian pharmacies (Mar 2026); factory proofs of concept with Mercedes-Benz and Zeekr (reported 2025)
+LimX Dynamics · China
+
+### LimX Oli
+
+LimX Oli is a full-size bipedal humanoid from Shenzhen-based LimX Dynamics, launched in July 2025 mainly as a development platform for researchers, developers and integrators. The company also positions it for guidance, inspection and service work.
+- Height: 165 cm
+- Weight: under 55 kg (with battery, per press)
+- Moves on: Legs
+- Built for: Research, Retail & service, Inspection
+- Price: from RMB 158,000 reported at launch (LimX quotes on request)
+- Status: On sale
+Status note Launched for order in July 2025 in Lite, EDU and Super versions. As of 4 November 2026 the EDU version was listed in stock at RobotShop, and in July 2026 LimX used Oli to demo its COSA 0.5 agentic OS doing household chores.
+Compare
+
+## Stand them side by side.
+
+Pick two robots. They are drawn to scale next to a 170 cm person when the maker publishes a height. Heights that are not disclosed are drawn at a nominal size and marked.
+Speculative from here on
+
+## Night falls on 2026. Here is what might come next.
+
+Everything below this line is imagined: scenarios for 2027 to 2035, built from today's signals but not forecasts. Facts stay in the field guide above.
+Futures · speculative
+
+## Four rooms of the near future.
+
+Each scene starts from real footage of humanoids today, from the makers' own channels where possible. The "signal" line points back to something real in the field guide; the speculation that follows is imagination, labelled as such. Videos load from YouTube only when you press play.
+Real footage today “NEO The Home Robot | Order Today”, 1X, 2025. Watch on YouTube (opens in a new tab)
+Home · 2027 → 2029
+
+### The first robots that live with us.
+
+Signal today 1X has taken preorders for NEO, a soft-bodied home humanoid, and launch coverage noted that many tasks were teleoperated by people at first.
+Speculation: by 2029 a few early-adopter homes may run a humanoid that tidies, fetches and folds while learning from remote human help. The household rules that matter most could be simple ones: a visible light whenever a remote person is driving, rooms the robot never enters, and the right to say "not now".
+Real footage today “Digit's First Day of Work at GXO”, Agility, 2024. Watch on YouTube (opens in a new tab)
+Factory & warehouse · 2027 → 2031
+
+### Totes first, then whole shifts.
+
+Signal today Several robots in the guide are in paid pilots or early commercial use in car plants and warehouses, mostly moving totes and parts.
+Speculation: the dull, repetitive jobs go first: tote moving, line-side kitting, overnight restocking. A new kind of job may grow beside them, a "robot shepherd" who trains, supervises and rescues a small fleet, and decides which tasks stay human because people want them to.
+Real footage today “Unitree Kung Fu Bot Pray for Blessings at the Temple of Heaven: Wish Everyone All the Best”, Unitree Robotics, 2026. Watch on YouTube (opens in a new tab)
+City · 2030 → 2033
+
+### Sharing the pavement.
+
+Signal today Two robots in the guide already roll on wheeled bases, built for shops, pharmacies and factory inspection rather than stairs.
+Speculation: in the early 2030s, wheeled humanoids may staff late-night pharmacies and sorting rooms long before legged ones walk the streets. Cities could borrow from cycling: marked lanes, speed limits near schools, a clear ID on every chassis, and one rule above all, people have right of way.
+Real footage today “Meet Valkyrie, NASA’s humanoid robot paving way to the moon and Mars”, New Scientist, 2024. Watch on YouTube (opens in a new tab)
+Frontier · 2033 → 2035
+
+### Where no one should have to go first.
+
+Signal today Apollo grew out of work with NASA support (NASA Spinoff, January 2026), and the guide includes open research platforms that labs use to test new walking and balance skills.
+Speculation: by the mid-2030s, humanoids may be sent ahead of people into disaster zones, nuclear clean-up and lunar habitat preparation, places built for human tools but too dangerous for human bodies. The test of a grounded future is that people still decide where we go and why.
+Trajectories · speculative
+
+## Where each kind of humanoid may head, 2027 to 2035.
+
+Speculative trajectory
+
+### Home companions
+
+Today: 1X NEO, Figure 03
+- 2027 First paid deliveries reach early adopters; remote human helpers quietly fill the gaps in autonomy.
+- 2030 Laundry, tidying and fetching become routine in a minority of homes; a visible remote-operator light becomes a norm.
+- 2035 Home humanoids become a household appliance class with privacy ratings, as cars have safety ratings.
+Speculative trajectory
+
+### Factory and logistics workers
+
+Today: Agility Robotics Digit, Apptronik Apollo, Boston Dynamics Atlas, UBTECH Walker S2, Tesla Optimus, EngineAI T800
+- 2027 Tote moving and parts sequencing scale from pilots to fleets of dozens at a few plants.
+- 2030 Robots-as-a-service is common in warehouses; humans move into fleet supervision, training and exception handling.
+- 2035 Lights-out night shifts in some plants; the policy debate turns to how productivity gains are shared.
+Speculative trajectory
+
+### Wheeled mobile manipulators
+
+Today: Hexagon AEON, Galbot G1, Humanoid HMND 01 Alpha
+- 2027 Wheels win on flat floors: pharmacies, convenience stores, machine tending and inspection.
+- 2030 Shop back-rooms and hospital stores run around the clock with a handful of wheeled humanoids.
+- 2035 Buildings are designed with ramps, docking points and robot-height shelves in mind.
+Speculative trajectory
+
+### Research and developer platforms
+
+Today: Unitree G1, Unitree H2, LimX Oli
+- 2027 Affordable bodies put humanoids in university labs and maker spaces worldwide.
+- 2030 Open skills libraries let a robot learn a task from a few human demonstrations.
+- 2035 A generation of engineers grows up programming bodies, not only screens.
+Speculative trajectory
+
+### Care, retail and service
+
+Today: Fourier GR-3, AGIBOT A2, XPENG IRON
+- 2027 Robots greet, guide and demonstrate in showrooms and stores, under staff supervision.
+- 2030 Care settings trial assistive humanoids for lifting, fetching and companionship, with strict consent rules.
+- 2035 The hardest question is not capability but dignity: which care must always be human.
+Living together · speculative
+
+## How we might share homes, work and cities.
+
+### Homes
+
+- A visible signal whenever a remote human is seeing through the robot's eyes.
+- Rooms and hours that are robot-free by default.
+- Chores handed over so time goes back to people, not to more screens.
+- A "pause" word every household member, including children, can use.
+
+### Work
+
+- Robots take the heavy, repetitive and risky tasks first.
+- Workers who train and supervise fleets share in the productivity they create.
+- A human stays accountable for every task a robot performs.
+- Some craft stays human on purpose, because people value it.
+
+### Cities
+
+- Marked lanes, speed limits and quiet hours for machines in public.
+- A readable ID on every chassis, like a number plate.
+- People always have right of way.
+- Public spaces designed for humans first, robots second.
+A companion to Grounded 2027
+
+## Another intelligence, now with a body.
+
+Grounded 2027 argues that 2027 is the year we learn to share the planet with another high-functioning intelligence. Humanoids give that intelligence hands and feet. Here are its five resolutions, read for a world of robots:
+- Stay in touch with reality. Ask who, or what, is actually doing the task: a model, or a person teleoperating it from far away.
+- Stay in touch with each other. Let robots carry the laundry so people can carry the conversation. Use the time they give back on someone you love.
+- Create together. Teach the machine with your hands, and keep showing the work to a human before calling it finished.
+- Stay curious. Ask what these bodies are for, and who they serve, not only what they can do.
+- Stay normal. Keep the rituals: the shared meal, the walk, the handwritten note. Normal is the anchor that holds when everything else moves.
+Questions
+
+## Humanoids, answered.
+
+What is a humanoid robot?
+A humanoid robot is a machine with a roughly human body plan: a head, a torso, two arms with hands and, usually, two legs. Some, like Hexagon AEON and Galbot G1, keep a human upper body but roll on wheels. The human shape lets a robot use spaces, tools and doors built for people.
+Which humanoid robots can you buy or order today?
+As of December 2026, the robots in this guide listed as on sale are AGIBOT A2, Agility Robotics Digit (rented as a service), Fourier GR-3 (through a distributor), UBTECH Walker S2, Unitree G1, EngineAI T800, Galbot G1 and LimX Oli. 1X NEO and Unitree H2 take preorders. Most of them are sold to businesses and labs rather than households.
+How much does a humanoid robot cost?
+Few makers publish prices. Unitree lists the G1 from US$13,500 and the H2 at US$29,900; 1X lists NEO at US$20,000 or US$499 a month; EngineAI launched the T800 from RMB 180,000. Other makers quote on request, so this guide marks their prices as not disclosed.
+Which is the tallest and the smallest humanoid in the lineup?
+The wheeled version of Humanoid's HMND 01 Alpha is listed at 220 cm. Among walking robots, Boston Dynamics lists the production Atlas at 1.9 m. The smallest is Unitree G1 at 132 cm.
+Are humanoid robots in people's homes yet?
+Barely. 1X says its first NEO deliveries in 2026 go to friends and family of the 1X team, with wider deliveries following in preorder order. Figure has said Figure 03 is designed for homes but has not announced a consumer sale date. Most humanoids today work in factories, warehouses, labs and shops.
+Which humanoids roll on wheels instead of walking?
+Hexagon AEON and Galbot G1 move on wheels, and Humanoid's HMND 01 Alpha comes in a wheeled industrial version as well as a bipedal one. Wheels are simpler and more stable on flat factory and shop floors.
+Is the Futures section a forecast?
+No. Everything after the line marked Speculative from here on is imagined: scenarios for 2027 to 2035 built from today's signals. Facts about the robots stay in the field guide, with sources.
+Are these photos of the real robots?
+No. Every figure is an original, stylised drawing made for this site to suggest each robot's silhouette and colours. The site uses no company logos or product photos, and no maker is affiliated with it.
+How does Humanoids 2027 relate to Grounded 2027?
+Grounded 2027 is a collective new year's resolution for living alongside another high-functioning intelligence. Humanoids 2027 is its companion: it looks at that intelligence when it has a body, and reads the five Grounded resolutions for a world of robots.
+Sources
+
+## Where the facts come from.
+
+Facts checked against public sources up to 30 Dec 2026. If a maker hasn't published a number, we say "not disclosed".
+
+### Status
+
+- On sale: customers can buy, rent or receive it.
+- Preorder: orders or deposits are open.
+- Pilot: in trials with partners or the maker's own factories.
+- Prototype: shown, not yet in use.
+
+### Still unconfirmed
+
+- Specs: Tesla Optimus and XPENG IRON publish no height or weight. Digit shows Digit 5 specs; Apollo shows 2023 specs.
+- Conflicting figures: weight for EngineAI T800, Galbot G1 and LimX Oli; size for UBTECH Walker S2 (we use the manual); small height differences for Unitree G1 and H2.
+- Deployments: no confirmed paying-customer deliveries for 1X NEO. Unconfirmed counts or timing for Atlas at Hyundai, HMND 01 at Schaeffler, Galbot G1 (company figures) and Unitree H2 deliveries. No named care sites for Fourier GR-3, and no named customers for EngineAI T800.
+- Prices: no official price for AGIBOT A2; reports conflict for LimX Oli.
+- Design: Hexagon AEON's wheeled legs come from one source. Body colours follow the infographic, since most makers don't publish them.
+- NEO 1X Technologies, 2026
+- NEO Home Robot - Order Today 1X Technologies, 2026
+- 1X Technologies Wikipedia, 2026
+- 1X to deliver humanoid household robot Neo to US customers in 2026 heise online, 2026
+- AGIBOT A2 Ultra AgiBot, 2026
+- AGIBOT's 15,000th Robot Rolls Off the Production Line AgiBot, 2026-06-28
+- AGIBOT at CES 2026 (press release) DIGITIMES, 2026-01-07
+- AgiBot A2 Ultra Humanoid Robot RobotShop, 2026
+- Agility Robotics debuts Digit 5 humanoid robot for cooperatively safe work at scale Robotics 24/7, 2026-09-15
+- Agility Robotics says more than 30 companies considering Digit humanoid robot Robotics & Automation News, 2026-11-02
+- Agility's Digit humanoid lands its first official job (GXO) TechCrunch, 2024-06-27
+- Digit - Solution Agility Robotics, 2026
+- Industrial Productivity (Apptronik Apollo) NASA Spinoff, 2026-01-06
+- This is Apptronik's humanoid robot, Apollo Apptronik (reprint of TechCrunch), 2023-08
+- GXO could deploy 1,000 Apptronik humanoid robots over four years DC Velocity, 2026-11-12
+- Atlas Spec Sheet Boston Dynamics, 2026-01
+- CES 2026: Boston Dynamics unveils new Atlas humanoid robot Robotics 24/7, 2026-01-07
+- Hyundai Revealed Boston Dynamics' Next-Gen Humanoid Robots BGR, 2026-01-14
+- Boston Dynamics begins robot testing at Metaplant Interesting Engineering, 2026-09-28
+- Boston Dynamics unveils production-ready version of Atlas robot at CES 2026 Engadget, 2026-01-08
+- Figure 03 specs Figure AI, 2026
+- Introducing Figure 03 Figure AI, 2025-10-09
+- F.03 Arrives at BMW Figure AI, 2026-06-30
+- Humanoid robot Figure 03 cleans houses, does laundry and delivers packages designboom, 2025-10-09
+- Meet GR-3: Beyond Function, Designed to Care - Fourier to Unveil Its First Care-Centric Humanoid Fourier via PR Newswire, 2025-08-06
+- Fourier Makes CES Debut With GR-3, a Next-Generation Care-Focused Humanoid Robot Fourier via PR Newswire, 2026-01-06
+- Fourier Intelligence unveils the Care-bot GR-3, its first full-sized companion humanoid robot TechNode, 2025-08-07
+- Fourier GR3 Humanoid Robot Care-Bot (distributor listing) RBTX (igus), 2026
+- Fourier (company) Wikipedia, 2026
+- Fourier GR-3 Humanoid Robot TechEBlog, 2025-08
+- Tesla Officially Begins Optimus Robot Production; Demo Coming Soon Not a Tesla App, 2026-10-22
+- Tesla starts Optimus production in Fremont, says 20,000 robots a week is about a year away Drive Tesla Canada, 2026-10-21
+- Musk Says Optimus Will Have a 'Great Hand' No Demo Robot Has. Optimus V3 Is Already 8 Months Late TIKR, 2026-12-07
+- Tesla Optimus Gen 3 / Humanoids Summit Tesla North, 2026-12-04
+- Tesla China says Optimus V3 'about to be unveiled' Teslarati, 2026-02-02
+- Tesla's Optimus Gen 2 robot New Atlas, 2023-12-12
+- Tesla, Inc. Wikipedia, 2026
+- Walker S2 Product Manual (spec table: 176 cm, 70 kg excl. dexterous hand) UBTECH, 2025-10
+- UBTECH Humanoid Robot Walker S2 Begins Mass Production and Delivery, with Orders Exceeding 800 Million Yuan UBTECH via PR Newswire, 2025-11-17
+- UBTech's full-size humanoid robot revenue jumps 1,445% in H1 2026 KrASIA, 2026-08-28
+- Working 24/7: Walker S2 robot replaces its own batteries heise online, 2025-07-24
+- Ubtech Robotics Aktie: 1.000 Walker S2 ausgeliefert, Siemens-Partnerschaft Börse Express, 2026-07-23
+- Unitree G1 (official product page) Unitree Robotics, 2026
+- Humanoid robot Unitree G1 costs 16,000 dollars heise online, 2024-05-16
+- Unitree ships 11,200 bipedal humanoids in 2026, setting early pace for the physical AI market ABI Research, 2026-12-15
+- Unitree Robotics Wikipedia, 2026
+- Unitree H2 Destiny Awakening (official product page) Unitree Robotics, 2026
+- Unitree unveils H2 humanoid robot with lifelike design TechNode, 2025-10-20
+- Unitree H2 Humanoid Robot (reseller listing) RobotShop, 2026-10-14
+- Unitree Announces H2 Plus, an NVIDIA Isaac GR00T Reference Humanoid Robot for Academic Research Unitree via PR Newswire, 2026-06-01
+- IRON, the First General-Purpose Humanoid Robot, Rolls Off XPENG's New Production Line XPENG, 2026-09-08
+- Chinese EV maker XPENG unveils Next-Gen IRON humanoid CGTN, 2025-11-06
+- XPENG unveils next-generation humanoid robot IRON, to begin mass production by end of 2026 SMM (metal.com), 2025-11-06
+- Xpeng AI Day: new AI model powering robots, robotaxis and flying cars Electrek, 2025-11-05
+- XPeng IRON humanoid robot production line Electrek, 2026-09-07
+- Xpeng ramps up physical AI push at 2026 AI Day CnEVPost, 2026-11-25
+- AEON product page (specs: height 165cm, weight 60kg, 34 DoF, top speed 2.4 m/s) Hexagon Robotics, 2026
+- Hexagon launches AEON, a humanoid built for industry (press release, Stockholm dateline) Hexagon via Cision/AAP, 2025-06-17
+- Hexagon Robotics and Schaeffler deploy a fleet of AEON humanoids Hexagon Robotics, 2026-04-22
+- Hexagon Robotics' AEON wins the iF DESIGN AWARD 2026 Hexagon Robotics, 2026-02-25
+- Hexagon Taps NVIDIA Robotics and AI Software to Build and Deploy AEON, a New Humanoid NVIDIA Blog, 2025-06-17
+- Hexagon rolls out a wheel-footed bipedal humanoid for manufacturing Association for Advancing Automation (automate.org), 2025
+- HMND 01 Alpha Wheeled product page Humanoid (SKL Robotics Ltd), 2026
+- HMND 01 Alpha Bipedal product page Humanoid (SKL Robotics Ltd), 2026
+- Siemens and Nvidia trial a humanoid robot at Erlangen factory The Next Web, 2026-04-20
+- Humanoid signs major deal to deploy wheeled robots at Schaeffler factories Emirates 24|7, 2026-05-13
+- Humanoid / Schaeffler factory robot trials (citing Reuters, 23 Dec 2026) XenoSpectrum, 2026-12-25
+- Artem Sokolov, Founder of Humanoid - Interview Series Unite.AI, 2025-06-03
+- ENGINEAI T800 product page EngineAI, 2026
+- EngineAI launches Shenzhen intelligent manufacturing base as first batch of T800 humanoid robots roll off the production line to begin mass delivery PR Newswire, 2026-05-29
+- EngineAI taking orders for 'worker robot' Shenzhen Development and Reform Commission, 2025-12-05
+- EngineAI T800 humanoid New Atlas, 2025-12-23
+- EngineAI unveils T800 humanoid robot Global Times, 2025-12-02
+- Galbot G1 product page (specs) Galbot, 2026
+- China's first pharmacy robot goes into service in Beijing CGTN, 2026-03-13
+- 24-hour operation, 400 orders a day, 100% accuracy: Galbot robots work alongside pharmacists The Paper (澎湃新闻), 2026-09-30
+- Galbot's humanoid robots do the boring stuff, and that's the point KrASIA (36Kr), 2025-07-09
+- LimX Oli product page LimX Dynamics, 2026
+- LimX Dynamics launches humanoid robot LimX Oli starting at $21,800 TechNode, 2025-07-31
+- LimX Oli: Modular humanoid robot with a large range of motion heise online, 2025-08-06
+- LimX raises $200M to build embodied intelligence humanoid robotics SiliconANGLE, 2026-02-02
+- LimX Dynamics demos Oli with COSA 0.5 Pandaily, 2026-07-16
+- LimX Dynamics Oli EDU Humanoid Robot (retail listing) RobotShop, 2026-11-04
+
+## More from the observatory
+
+Humanoids 2027 is one of several sites published by AK Venture Corporation at https://akventurecorp.github.io/, an observatory for the near future.
+
+- [An observatory for the near future](https://akventurecorp.github.io/): the home page, with every site and its own summary ([llms.txt](https://akventurecorp.github.io/llms.txt))
+- [Grounded 2027](https://akventurecorp.github.io/grounded2027/): a collective new year's resolution for living alongside artificial intelligence
+- [The 2027 Race: Oscars 2027 Predictions](https://akventurecorp.github.io/oscars/): an unofficial, fan-made guide to the race for the 99th Academy Awards

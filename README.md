@@ -21,7 +21,7 @@ The figures are original, stylised drawings. They are not photos, company logos 
 
 ## Tech
 
-This is a static site with no runtime dependencies. The page content lives in `data/*.json`, and `tools/build.mjs` bakes it into `index.html`, including the figures, the JSON-LD, `llms.txt` and `sitemap.xml`:
+This is a static site with no runtime dependencies. The page content lives in `data/*.json`, and `tools/build.mjs` bakes it into `index.html`, including the figures, the JSON-LD, `llms.txt`, `llms-full.txt` (the page as plain text, via `tools/text.mjs`) and `sitemap.xml`:
 
 ```sh
 node tools/build.mjs
@@ -31,6 +31,6 @@ node tools/build.mjs
 
 The page is responsive and accessible. It respects `prefers-reduced-motion`, and its key text is in plain HTML.
 
-Search and answer engines: canonical, Open Graph and Twitter tags, JSON-LD (`WebSite`, `WebPage`, `ItemList` of `Product`, `VideoObject`, `FAQPage`), `robots.txt`, `sitemap.xml` and `llms.txt`.
+Search and answer engines: canonical, Open Graph and Twitter tags, JSON-LD (the shared publisher `Organization` `https://akventurecorp.github.io/#organization`, `WebSite`, `WebPage` with `speakable`, `BreadcrumbList`, `ItemList` of `Product`, `VideoObject`, `FAQPage`), `robots.txt`, `sitemap.xml`, `llms.txt` and `llms-full.txt`. The footer links the other sites under "More from the observatory".
 
 Specs change quickly. The facts were checked against public sources as of December 2026; see the Sources section on the site.

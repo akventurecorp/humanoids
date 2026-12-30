@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Humanoids 2027: 17 real humanoid robots and their future</title>
-<meta name="description" content="An animated, cited field guide to 17 real humanoid robots, from 1X NEO and Figure 03 to Tesla Optimus and Unitree G1: who makes them, how tall they are, what they are for and whether you can buy one. Plus clearly labelled speculative futures for 2027 to 2035.">
+<meta name="description" content="A cited field guide to 17 real humanoid robots, from 1X NEO to Tesla Optimus: who makes them, what they are for, whether you can buy one, and what comes next.">
 <link rel="canonical" href="https://akventurecorp.github.io/humanoids/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#efe6d8">
@@ -29,6 +29,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="sitemap" type="application/xml" href="https://akventurecorp.github.io/humanoids/sitemap.xml">
 <link rel="alternate" type="text/plain" title="LLM summary" href="https://akventurecorp.github.io/humanoids/llms.txt">
+<link rel="alternate" type="text/plain" title="LLM full text" href="https://akventurecorp.github.io/humanoids/llms-full.txt">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/fraunces@5/full.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/fraunces@5/full-italic.css">
@@ -297,6 +298,12 @@ section{position:relative}
 .vfy-un{margin:0 0 2rem;padding-left:1.1rem;display:grid;gap:.4rem}.vfy-un b{color:var(--nink);font-weight:600}
 footer{padding:3rem 0 4rem;border-top:1px solid rgba(255,255,255,.1);font-size:.85rem;color:var(--nmuted)}
 footer a{color:var(--nink)}
+footer .more{margin:2rem 0}
+footer .more h2{margin:0 0 .9rem;font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--nmuted)}
+footer .more ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:.6rem}
+footer .more a{display:block;height:100%;text-decoration:none;padding:.9rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);font-family:var(--serif);font-size:1.05rem;line-height:1.25;transition:border-color .3s,background .3s}
+footer .more a:hover{border-color:var(--cool);background:rgba(255,255,255,.08)}
+footer .more a span{display:block;margin-bottom:.3rem;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--nmuted)}
 .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .js .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){
@@ -325,7 +332,7 @@ footer a{color:var(--nink)}
   <p class="eyebrow mono">A field guide to the bodies arriving in 2027</p>
   <h1 id="h1">Humanoids <span class="y" id="yr"><b>2</b><b>0</b><b>2</b><b>7</b></span></h1>
   <div class="rule" aria-hidden="true"></div>
-  <p class="sub">Seventeen real humanoid robots, drawn and animated by hand and checked against public sources. Watch them wake up, then follow them from the factory floor into a clearly labelled, speculative future.</p>
+  <p class="sub" id="summary">Seventeen real humanoid robots, drawn and animated by hand and checked against public sources. Watch them wake up, then follow them from the factory floor into a clearly labelled, speculative future.</p>
   <div class="lineup-wrap" id="lineup">
     <h2 class="sr-only">The lineup</h2>
     <ul class="lineup sleep" id="lu" aria-label="Seventeen humanoid robots, drawn to scale where height is published">
@@ -479,7 +486,7 @@ footer a{color:var(--nink)}
 </section>
 
 <section class="faq" id="faq" aria-labelledby="faq-h">
-  <div class="wrap"><p class="kick mono">Questions</p><h2 id="faq-h">Humanoids, <em>answered</em>.</h2><div style="margin-top:2rem">
+  <div class="wrap"><p class="kick mono">Questions</p><h2 id="faq-h">Humanoids, <em>answered</em>.</h2><div style="margin-top:2rem" id="faq-list">
 {{FAQ}}
   </div></div>
 </section>
@@ -514,7 +521,15 @@ footer a{color:var(--nink)}
 
 <footer class="night"><div class="wrap">
   <p><b>Humanoids 2027</b> is an independent, non-commercial site in the <a href="https://akventurecorp.github.io/">akventurecorp.github.io observatory</a>, a companion to <a href="https://akventurecorp.github.io/grounded2027/">Grounded 2027</a>. Inspired by the infographic "The Humanoid Army of 2026". The figures are original stylised illustrations, not photographs, and use no company logos. Product names and trademarks belong to their owners; no maker endorses or is affiliated with this site. Futures sections are speculation.</p>
-  <p><a href="llms.txt">llms.txt</a> · <a href="sitemap.xml">sitemap.xml</a> · <a href="https://github.com/akventurecorp/humanoids">Source on GitHub</a> · Updated {{TODAY}}</p>
+  <nav class="more" aria-labelledby="more-h">
+    <h2 class="mono" id="more-h">More from the observatory</h2>
+    <ul>
+      <li><a href="https://akventurecorp.github.io/"><span>The observatory</span>An observatory for the near future</a></li>
+      <li><a href="https://akventurecorp.github.io/grounded2027/"><span>AKV-01 · The Twin Star</span>Grounded 2027</a></li>
+      <li><a href="https://akventurecorp.github.io/oscars/"><span>AKV-02 · The Contender Cluster</span>The 2027 Race: Oscars predictions</a></li>
+    </ul>
+  </nav>
+  <p><a href="llms.txt">llms.txt</a> · <a href="llms-full.txt">llms-full.txt</a> · <a href="sitemap.xml">sitemap.xml</a> · <a href="https://github.com/akventurecorp/humanoids">Source on GitHub</a> · Updated {{TODAY}}</p>
 </div></footer>
 
 <script type="application/json" id="robot-data">{{DATA}}</script>

@@ -4,11 +4,13 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { figure, human } from './figure.mjs';
+import { pageText } from './text.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const p = x => join(root, x);
 const BASE = 'https://akventurecorp.github.io/humanoids/';
 const today = new Date().toISOString().slice(0, 10);
+const HOST = 'https://akventurecorp.github.io/', ORG_ID = HOST + '#organization';
 const R = JSON.parse(readFileSync(p('data/robots.json'), 'utf8'));
 const V = JSON.parse(readFileSync(p('data/visuals.json'), 'utf8'));
 const FAQ = JSON.parse(readFileSync(p('data/faq.json'), 'utf8'));
@@ -72,17 +74,24 @@ const stats = { robots: R.length, countries: countries.length, legged: R.filter(
   shipping: R.filter(r => r.status === 'shipping' || r.status === 'preorder').length };
 
 const ld = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'Organization', '@id': ORG_ID, name: 'AK Venture Corporation', url: HOST,
+    logo: { '@type': 'ImageObject', url: HOST + 'logo.png', width: 512, height: 512 }, sameAs: ['https://github.com/akventurecorp'] },
   { '@type': 'WebSite', '@id': BASE + '#website', url: BASE, name: 'Humanoids 2027', inLanguage: 'en', description: 'An animated, cited field guide to 17 real humanoid robots and their speculative futures, 2027 to 2035.',
-    publisher: { '@type': 'Organization', name: 'AK Venture Corporation', url: 'https://github.com/akventurecorp' }, isPartOf: { '@id': 'https://akventurecorp.github.io/#website' } },
+    publisher: { '@id': ORG_ID }, isPartOf: { '@id': 'https://akventurecorp.github.io/#website' } },
   { '@type': 'WebPage', '@id': BASE + '#webpage', url: BASE, name: 'Humanoids 2027: 17 real humanoid robots and their future', isPartOf: { '@id': BASE + '#website' },
-    primaryImageOfPage: BASE + 'og-image.png', dateModified: today, mainEntity: { '@id': BASE + '#robots' }, about: { '@type': 'Thing', name: 'Humanoid robot' } },
+    primaryImageOfPage: { '@type': 'ImageObject', url: BASE + 'og-image.png', width: 1200, height: 630 }, dateModified: today, inLanguage: 'en',
+    mainEntity: { '@id': BASE + '#robots' }, about: { '@type': 'Thing', name: 'Humanoid robot' }, publisher: { '@id': ORG_ID }, breadcrumb: { '@id': BASE + '#breadcrumb' },
+    speakable: { '@type': 'SpeakableSpecification', cssSelector: ['#summary', '#faq-list'] } },
+  { '@type': 'BreadcrumbList', '@id': BASE + '#breadcrumb', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Observatory', item: HOST }, { '@type': 'ListItem', position: 2, name: 'Humanoids 2027', item: BASE }] },
   { '@type': 'ItemList', '@id': BASE + '#robots', name: 'Seventeen humanoid robots of 2026', numberOfItems: R.length, itemListOrder: 'https://schema.org/ItemListUnordered',
     itemListElement: R.map((r, i) => ({ '@type': 'ListItem', position: i + 1, url: BASE + '#' + r.id, name: r.fullName || r.name,
       item: { '@type': 'Product', name: r.fullName || r.name, category: 'Humanoid robot', description: r.summary, url: BASE + '#' + r.id,
         manufacturer: { '@type': 'Organization', name: r.maker }, ...(r.height !== 'not disclosed' ? { height: r.height } : {}), ...(r.weight !== 'not disclosed' ? { weight: r.weight } : {}) } })) },
-  ...VIDS.map(v => ({ '@type': 'VideoObject', '@id': BASE + '#video-' + v.scene, name: v.title, thumbnailUrl: [thumb(v), thumb(v, 'hqdefault')],
+  ...VIDS.map(v => ({ '@type': 'VideoObject', '@id': BASE + '#video-' + v.scene, name: v.title,
+    description: `Real footage of humanoid robots today from ${v.channel}, shown in the ${v.scene} scene of the speculative futures section of Humanoids 2027.`, thumbnailUrl: [thumb(v), thumb(v, 'hqdefault')],
     uploadDate: v.uploadDate, duration: v.duration, embedUrl: embed(v), url: watch(v), isPartOf: { '@id': BASE + '#webpage' } })),
-  { '@type': 'FAQPage', '@id': BASE + '#faq', mainEntity: FAQ.map(q => ({ '@type': 'Question', name: q.q, acceptedAnswer: { '@type': 'Answer', text: q.a } })) }
+  { '@type': 'FAQPage', '@id': BASE + '#faq', url: BASE + '#faq', isPartOf: { '@id': BASE + '#webpage' }, mainEntity: FAQ.map(q => ({ '@type': 'Question', name: q.q, acceptedAnswer: { '@type': 'Answer', text: q.a } })) }
 ] };
 
 let html = readFileSync(p('src/template.html'), 'utf8');
@@ -129,11 +138,25 @@ ${VIDS.map(v => `  - ${v.scene}: "${v.title}", ${v.channel}, ${v.uploadDate.slic
 - [Compare two robots at true scale](${BASE}#compare)
 - [FAQ](${BASE}#faq)
 - [Sources](${BASE}#sources)
+- [Full text for LLMs](${BASE}llms-full.txt): the whole page as plain text
 
 ## Notes for citation
 
 The figures on the site are original stylised illustrations, not photographs, and use no company logos. Product names belong to their owners. This is an independent site with no affiliation to any robot maker.
+
+## More from the observatory
+
+Humanoids 2027 is one of several sites published by AK Venture Corporation at ${HOST}, an observatory for the near future.
+
+- [An observatory for the near future](${HOST}): the home page, with every site and its own summary ([llms.txt](${HOST}llms.txt))
+- [Grounded 2027](${HOST}grounded2027/): a collective new year's resolution for living alongside artificial intelligence
+- [The 2027 Race: Oscars 2027 Predictions](${HOST}oscars/): an unofficial, fan-made guide to the race for the 99th Academy Awards
 `);
+{
+  const short = readFileSync(p('llms.txt'), 'utf8');
+  const head = short.split('\n## ')[0].trim().replace('# Humanoids 2027', '# Humanoids 2027 (full text)');
+  writeFileSync(p('llms-full.txt'), `${head}\n\nPublisher: AK Venture Corporation (${HOST}). Updated ${today}. Short summary: ${BASE}llms.txt\n\n---\n\n${pageText(html)}\n\n## More from the observatory\n\n${short.split('## More from the observatory\n\n')[1]}`);
+}
 
 writeFileSync(p('sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
@@ -148,6 +171,11 @@ writeFileSync(p('sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
   </url>
   <url>
     <loc>${BASE}llms.txt</loc>
+    <lastmod>${today}</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>${BASE}llms-full.txt</loc>
     <lastmod>${today}</lastmod>
     <priority>0.3</priority>
   </url>

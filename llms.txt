@@ -42,7 +42,16 @@ Site: https://akventurecorp.github.io/humanoids/
 - [Compare two robots at true scale](https://akventurecorp.github.io/humanoids/#compare)
 - [FAQ](https://akventurecorp.github.io/humanoids/#faq)
 - [Sources](https://akventurecorp.github.io/humanoids/#sources)
+- [Full text for LLMs](https://akventurecorp.github.io/humanoids/llms-full.txt): the whole page as plain text
 
 ## Notes for citation
 
 The figures on the site are original stylised illustrations, not photographs, and use no company logos. Product names belong to their owners. This is an independent site with no affiliation to any robot maker.
+
+## More from the observatory
+
+Humanoids 2027 is one of several sites published by AK Venture Corporation at https://akventurecorp.github.io/, an observatory for the near future.
+
+- [An observatory for the near future](https://akventurecorp.github.io/): the home page, with every site and its own summary ([llms.txt](https://akventurecorp.github.io/llms.txt))
+- [Grounded 2027](https://akventurecorp.github.io/grounded2027/): a collective new year's resolution for living alongside artificial intelligence
+- [The 2027 Race: Oscars 2027 Predictions](https://akventurecorp.github.io/oscars/): an unofficial, fan-made guide to the race for the 99th Academy Awards
