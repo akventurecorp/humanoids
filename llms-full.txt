@@ -517,5 +517,5 @@ Facts checked against public sources up to 30 Dec 2026. If a maker hasn't publis
 Humanoids 2027 is one of several sites published by AK Venture Corporation at https://akventurecorp.github.io/, an observatory for the near future.
 
 - [An observatory for the near future](https://akventurecorp.github.io/): the home page, with every site and its own summary ([llms.txt](https://akventurecorp.github.io/llms.txt))
-- [Grounded 2027](https://akventurecorp.github.io/grounded2027/): a collective new year's resolution for living alongside artificial intelligence
+- [Grounded 2027](https://akventurecorp.github.io/grounded/): a collective new year's resolution for living alongside artificial intelligence
 - [The 2027 Race: Oscars 2027 Predictions](https://akventurecorp.github.io/oscars/): an unofficial, fan-made guide to the race for the 99th Academy Awards

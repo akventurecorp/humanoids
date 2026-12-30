@@ -129,7 +129,7 @@ ${R.map(r => `- **${r.fullName || r.name}** (${r.maker}, ${r.country}): height $
 - Real footage behind the four future scenes (home, factory, city, frontier), embedded on the page as click-to-play YouTube videos:
 ${VIDS.map(v => `  - ${v.scene}: "${v.title}", ${v.channel}, ${v.uploadDate.slice(0, 4)}: ${watch(v)}`).join('\n')}
 - How humans and humanoids might share homes, work and cities: ${BASE}#sharing
-- Staying grounded alongside a new kind of body (ties to Grounded 2027, https://akventurecorp.github.io/grounded2027/): ${BASE}#grounded
+- Staying grounded alongside a new kind of body (ties to Grounded 2027, https://akventurecorp.github.io/grounded/): ${BASE}#grounded
 
 ## Key pages
 
@@ -149,7 +149,7 @@ The figures on the site are original stylised illustrations, not photographs, an
 Humanoids 2027 is one of several sites published by AK Venture Corporation at ${HOST}, an observatory for the near future.
 
 - [An observatory for the near future](${HOST}): the home page, with every site and its own summary ([llms.txt](${HOST}llms.txt))
-- [Grounded 2027](${HOST}grounded2027/): a collective new year's resolution for living alongside artificial intelligence
+- [Grounded 2027](${HOST}grounded/): a collective new year's resolution for living alongside artificial intelligence
 - [The 2027 Race: Oscars 2027 Predictions](${HOST}oscars/): an unofficial, fan-made guide to the race for the 99th Academy Awards
 `);
 {

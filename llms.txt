@@ -33,7 +33,7 @@ Site: https://akventurecorp.github.io/humanoids/
   - city: "Unitree Kung Fu Bot Pray for Blessings at the Temple of Heaven: Wish Everyone All the Best", Unitree Robotics, 2026: https://www.youtube.com/watch?v=eQpyvR-B7hc
   - frontier: "Meet Valkyrie, NASA’s humanoid robot paving way to the moon and Mars", New Scientist, 2024: https://www.youtube.com/watch?v=hFGIWoTVDFY
 - How humans and humanoids might share homes, work and cities: https://akventurecorp.github.io/humanoids/#sharing
-- Staying grounded alongside a new kind of body (ties to Grounded 2027, https://akventurecorp.github.io/grounded2027/): https://akventurecorp.github.io/humanoids/#grounded
+- Staying grounded alongside a new kind of body (ties to Grounded 2027, https://akventurecorp.github.io/grounded/): https://akventurecorp.github.io/humanoids/#grounded
 
 ## Key pages
 
@@ -53,5 +53,5 @@ The figures on the site are original stylised illustrations, not photographs, an
 Humanoids 2027 is one of several sites published by AK Venture Corporation at https://akventurecorp.github.io/, an observatory for the near future.
 
 - [An observatory for the near future](https://akventurecorp.github.io/): the home page, with every site and its own summary ([llms.txt](https://akventurecorp.github.io/llms.txt))
-- [Grounded 2027](https://akventurecorp.github.io/grounded2027/): a collective new year's resolution for living alongside artificial intelligence
+- [Grounded 2027](https://akventurecorp.github.io/grounded/): a collective new year's resolution for living alongside artificial intelligence
 - [The 2027 Race: Oscars 2027 Predictions](https://akventurecorp.github.io/oscars/): an unofficial, fan-made guide to the race for the 99th Academy Awards
