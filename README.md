@@ -12,7 +12,7 @@ A companion to [Grounded 2027](https://akventurecorp.github.io/grounded2027/). I
 - **Field guide**: one card per robot, covering maker, country, height, weight, what it moves on, what it is built for, price and status. Every fact cites a numbered source. A spec the maker has not published says "not disclosed".
 - **Compare**: put any two robots side by side, to scale, next to a 170 cm person.
 - **Dusk**: the page turns from paper to night. Everything after this point is speculative.
-- **Futures, 2027 to 2035**: four animated scenes (home, factory, city, frontier), each tied to a real "signal today".
+- **Futures, 2027 to 2035**: four scenes (home, factory, city, frontier). Each one pairs a real YouTube video of humanoids today (listed in `data/videos.json`) with a "signal today" line and labelled speculation. Videos use a click-to-play facade: the page shows only an `i.ytimg.com` thumbnail until you press play, then loads the player from `youtube-nocookie.com`. Each video also has a plain link to YouTube.
 - **Trajectories and living together**: speculative paths by type of robot, plus ideas for sharing homes, work and cities.
 - **Grounded 2027**: the five resolutions, read for a world of robots.
 - **FAQ and sources**.
@@ -31,6 +31,6 @@ node tools/build.mjs
 
 The page is responsive and accessible. It respects `prefers-reduced-motion`, and its key text is in plain HTML.
 
-Search and answer engines: canonical, Open Graph and Twitter tags, JSON-LD (`WebSite`, `WebPage`, `ItemList` of `Product`, `FAQPage`), `robots.txt`, `sitemap.xml` and `llms.txt`.
+Search and answer engines: canonical, Open Graph and Twitter tags, JSON-LD (`WebSite`, `WebPage`, `ItemList` of `Product`, `VideoObject`, `FAQPage`), `robots.txt`, `sitemap.xml` and `llms.txt`.
 
 Specs change quickly. The facts were checked against public sources as of December 2026; see the Sources section on the site.

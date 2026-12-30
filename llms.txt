@@ -27,6 +27,11 @@ Site: https://akventurecorp.github.io/humanoids/
 ## Futures (speculative)
 
 - Home companions, factory and logistics workers, wheeled mobile manipulators, research platforms, and care and service robots are each given a speculative 2027–2035 trajectory on the page: https://akventurecorp.github.io/humanoids/#futures
+- Real footage behind the four future scenes (home, factory, city, frontier), embedded on the page as click-to-play YouTube videos:
+  - home: "NEO The Home Robot | Order Today", 1X, 2025: https://www.youtube.com/watch?v=LTYMWadOW7c
+  - factory: "Digit's First Day of Work at GXO", Agility, 2024: https://www.youtube.com/watch?v=AJpTpUqjgrY
+  - city: "Unitree Kung Fu Bot Pray for Blessings at the Temple of Heaven: Wish Everyone All the Best", Unitree Robotics, 2026: https://www.youtube.com/watch?v=eQpyvR-B7hc
+  - frontier: "Meet Valkyrie, NASA’s humanoid robot paving way to the moon and Mars", New Scientist, 2024: https://www.youtube.com/watch?v=hFGIWoTVDFY
 - How humans and humanoids might share homes, work and cities: https://akventurecorp.github.io/humanoids/#sharing
 - Staying grounded alongside a new kind of body (ties to Grounded 2027, https://akventurecorp.github.io/grounded2027/): https://akventurecorp.github.io/humanoids/#grounded
 

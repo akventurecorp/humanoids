@@ -105,7 +105,6 @@ section{position:relative}
 @media (max-width:1100px){.lineup{justify-content:flex-start}}
 .lu-hint{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 1rem;align-items:center;margin:1rem 0 0;padding:0 var(--pad);color:var(--ink2);text-align:center}
 #rewake{white-space:nowrap}
-@media (max-width:700px){.tdial{display:none}}
 @media (max-width:600px){.hero .eyebrow{letter-spacing:.1em;font-size:.62rem}.lu-n{font-size:.62rem}.lu-n b{font-size:.72rem}.lineup{--fh:250px}}
 .btn{font:inherit;font-size:.85rem;border:1px solid currentColor;background:transparent;color:inherit;border-radius:999px;padding:.45rem 1rem;cursor:pointer}
 .btn:hover{background:var(--ink);color:var(--paper)}.night .btn:hover{background:var(--nink);color:var(--night)}
@@ -226,39 +225,30 @@ section{position:relative}
 .tdial{position:sticky;top:4.4rem;z-index:4;display:flex;justify-content:flex-end;align-items:flex-start;pointer-events:none;height:0}
 .tdial div{pointer-events:auto;background:rgba(7,8,22,.7);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:.5rem .8rem;text-align:right}
 .tdial b{display:block;font-family:var(--serif);font-size:1.8rem;line-height:1;color:var(--warm);font-variant-numeric:tabular-nums}
+@media (max-width:700px){.tdial{display:none}}
 .scene{display:grid;grid-template-columns:1fr;gap:1.6rem;align-items:center;padding:4rem 0;min-height:80vh}
 @media (min-width:980px){.scene{grid-template-columns:1.25fr 1fr}.scene:nth-of-type(even) .art{order:2}}
 .art{position:relative;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
-.art svg.sc{width:100%;height:auto}
-.art .badge{position:absolute;top:.7rem;left:.7rem;background:rgba(7,8,22,.6);color:var(--nink)}
 .scene h3{font-size:clamp(1.8rem,1.4rem + 1.6vw,2.8rem);margin:.4rem 0 .9rem}
 .scene .when{color:var(--warm)}
 .scene p{color:var(--nmuted);margin:0 0 .9rem}
 .signal{border-left:2px solid var(--cool);padding:.2rem 0 .2rem .9rem;font-size:.9rem;color:var(--nink)!important}
 .signal .mono{display:block;color:var(--cool);font-size:.62rem;margin-bottom:.2rem}
 .spec-tag{color:var(--warm)!important;font-size:.9rem}
-/* scene animation (paused until visible) */
-.sc *{animation-play-state:paused}
-.scene.play .sc *{animation-play-state:running}
-.belt{animation:belt 6s linear infinite}
-@keyframes belt{from{transform:translateX(0)}to{transform:translateX(-120px)}}
-.roll{animation:roll 14s linear infinite}
-@keyframes roll{from{transform:translateX(-160px)}to{transform:translateX(900px)}}
-.stroll{animation:stroll 22s linear infinite}
-@keyframes stroll{from{transform:translateX(860px)}to{transform:translateX(-200px)}}
-.twinkle{animation:tw 3s ease-in-out infinite}
-@keyframes tw{50%{opacity:.25}}
-.glow{animation:glow 4s ease-in-out infinite}
-@keyframes glow{50%{opacity:.55}}
-.rise{animation:rise 18s ease-in-out infinite alternate}
-@keyframes rise{from{transform:translateY(16px)}to{transform:translateY(-10px)}}
-.fold .arm.r,.fold .arm.l{animation:fold 3.2s ease-in-out infinite}
-.fold .arm.l{animation-delay:-1.6s}
-@keyframes fold{0%,100%{transform:rotate(0)}40%,60%{transform:rotate(-38deg)}}
-.lift .arm{animation:lift 4s ease-in-out infinite}
-@keyframes lift{0%,100%{transform:rotate(-30deg)}50%{transform:rotate(-60deg)}}
-.moonwalk{animation:mw 16s ease-in-out infinite alternate}
-@keyframes mw{from{transform:translateX(0)}to{transform:translateX(220px)}}
+/* futures videos: click-to-play facade, 16:9 */
+.art.vid{margin:0;overflow:visible;border:0;border-radius:0;box-shadow:none;min-width:0}
+.yt,.vid iframe{display:block;position:relative;width:100%;height:auto;aspect-ratio:16/9;border:0;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 40px 80px -40px rgba(0,0,0,.8);outline:1px solid rgba(255,255,255,.12)}
+.yt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease),filter .5s var(--ease);filter:saturate(.9) brightness(.85)}
+.yt:hover img,.yt:focus-visible img{transform:scale(1.03);filter:none}
+.yt-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);line-height:0;filter:drop-shadow(0 6px 18px rgba(0,0,0,.5));transition:transform .2s}
+.yt-btn path:first-child{fill-opacity:.88}
+.yt:hover .yt-btn,.yt:focus-visible .yt-btn{transform:translate(-50%,-50%) scale(1.08)}
+.yt:hover .yt-btn path:first-child,.yt:focus-visible .yt-btn path:first-child{fill-opacity:1}
+.yt:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+.art.vid figcaption{margin-top:.7rem;font-size:.82rem;line-height:1.45;color:var(--nmuted)}
+.art.vid figcaption .mono{display:block;color:var(--cool);font-size:.62rem;margin-bottom:.15rem}
+.art.vid figcaption a{color:var(--nink);white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* classes table */
 .classes{padding:3rem 0}
@@ -420,69 +410,31 @@ footer a{color:var(--nink)}
     <div class="tdial" aria-hidden="true"><div><span class="mono">Scenario year</span><b id="tyear">2027</b></div></div>
     <p class="kick mono">Futures · speculative</p>
     <h2 id="fut-h">Four rooms of the <em>near future</em>.</h2>
-    <p class="lede">Each scene is a speculative sketch. Under each one, the "signal" line points back to something real in the field guide; the rest is imagination, labelled as such.</p>
+    <p class="lede">Each scene starts from real footage of humanoids today, from the makers' own channels where possible. The "signal" line points back to something real in the field guide; the speculation that follows is imagination, labelled as such. Videos load from YouTube only when you press play.</p>
 
     <article class="scene reveal" data-year="2027" aria-labelledby="s1">
-      <div class="art"><span class="badge">Speculative scene</span>
-        <svg class="sc" viewBox="0 0 800 450" role="img" aria-label="Illustration: an evening living room where a soft beige home robot folds laundry while a person reads on the sofa.">
-          <defs><linearGradient id="room" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1d2e"/><stop offset="1" stop-color="#4a2f34"/></linearGradient><radialGradient id="lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd89a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd89a" stop-opacity="0"/></radialGradient></defs>
-          <rect width="800" height="450" fill="url(#room)"/><rect y="360" width="800" height="90" fill="#3a2427"/>
-          <rect x="70" y="70" width="180" height="200" rx="6" fill="#141433"/><circle class="twinkle" cx="200" cy="120" r="22" fill="#fff3d6" opacity=".9"/><path d="M70 170h180M160 70v200" stroke="#4a2f34" stroke-width="6"/>
-          <circle class="glow" cx="640" cy="150" r="170" fill="url(#lamp)"/><path d="M640 120l-24 40h48z" fill="#ffd89a"/><rect x="637" y="160" width="6" height="200" fill="#1c1418"/>
-          <rect x="430" y="270" width="260" height="70" rx="20" fill="#7a4b4b"/><rect x="430" y="240" width="60" height="100" rx="20" fill="#6b4040"/><rect x="440" y="335" width="12" height="25" fill="#2a1a1c"/><rect x="668" y="335" width="12" height="25" fill="#2a1a1c"/>
-          <g fill="#f0c9a6"><circle cx="560" cy="222" r="16"/><path d="M536 300q4-62 24-62t26 62z"/><rect x="560" y="258" width="40" height="28" rx="3" fill="#e9e2d0"/></g>
-          <rect x="230" y="320" width="110" height="40" rx="8" fill="#c99a6e"/><rect x="240" y="306" width="34" height="14" rx="3" fill="#e9e2d0"/><rect x="278" y="309" width="34" height="11" rx="3" fill="#b9d0e6"/>
-          <svg x="290" y="190" width="94" height="171" overflow="visible" class="fold">{{FIG:neo}}</svg>
-        </svg></div>
+      {{VIDEO_HOME}}
       <div><p class="mono when">Home · 2027 → 2029</p><h3 id="s1">The first robots that live with us.</h3>
         <p class="signal"><span class="mono">Signal today</span>1X has taken preorders for NEO, a soft-bodied home humanoid, and launch coverage noted that many tasks were teleoperated by people at first.</p>
         <p class="spec-tag">Speculation: by 2029 a few early-adopter homes may run a humanoid that tidies, fetches and folds while learning from remote human help. The household rules that matter most could be simple ones: a visible light whenever a remote person is driving, rooms the robot never enters, and the right to say "not now".</p></div>
     </article>
 
     <article class="scene reveal" data-year="2029" aria-labelledby="s2">
-      <div class="art"><span class="badge">Speculative scene</span>
-        <svg class="sc" viewBox="0 0 800 450" role="img" aria-label="Illustration: a factory floor with totes on a moving conveyor, a teal logistics robot carrying a tote and a white industrial humanoid at a workstation, watched by a person with a tablet.">
-          <rect width="800" height="450" fill="#101a2a"/><g fill="#16243a"><rect x="0" y="40" width="800" height="16"/><rect x="60" y="0" width="14" height="300"/><rect x="380" y="0" width="14" height="300"/><rect x="700" y="0" width="14" height="300"/></g>
-          <g class="glow"><rect x="120" y="70" width="90" height="6" rx="3" fill="#7fe3ff" opacity=".7"/><rect x="460" y="70" width="90" height="6" rx="3" fill="#7fe3ff" opacity=".7"/></g>
-          <rect y="370" width="800" height="80" fill="#0c1422"/><path d="M0 372h800" stroke="#ffd89a" stroke-dasharray="20 14" stroke-width="3" opacity=".5"/>
-          <rect x="0" y="300" width="800" height="22" fill="#26354d"/>
-          <g class="belt">{{BELT}}</g>
-          <svg x="120" y="185" width="104" height="190" overflow="visible" class="walk">{{FIG:digit}}</svg>
-          <rect x="170" y="262" width="36" height="24" rx="3" fill="#ffb37a"/>
-          <svg x="470" y="180" width="104" height="190" overflow="visible" class="lift">{{FIG:apollo}}</svg>
-          <g fill="#f0c9a6"><circle cx="680" cy="248" r="15"/><path d="M660 372l4-92q16-14 32 0l4 92z" fill="#3f6b8a"/><rect x="690" y="280" width="26" height="18" rx="2" fill="#7fe3ff" opacity=".8"/></g>
-        </svg></div>
+      {{VIDEO_FACTORY}}
       <div><p class="mono when">Factory &amp; warehouse · 2027 → 2031</p><h3 id="s2">Totes first, then whole shifts.</h3>
         <p class="signal"><span class="mono">Signal today</span>Several robots in the guide are in paid pilots or early commercial use in car plants and warehouses, mostly moving totes and parts.</p>
         <p class="spec-tag">Speculation: the dull, repetitive jobs go first: tote moving, line-side kitting, overnight restocking. A new kind of job may grow beside them, a "robot shepherd" who trains, supervises and rescues a small fleet, and decides which tasks stay human because people want them to.</p></div>
     </article>
 
     <article class="scene reveal" data-year="2032" aria-labelledby="s3">
-      <div class="art"><span class="badge">Speculative scene</span>
-        <svg class="sc" viewBox="0 0 800 450" role="img" aria-label="Illustration: a night city street where a wheeled humanoid rolls along a marked robot lane while people walk past lit shop windows.">
-          <rect width="800" height="450" fill="#0a0c22"/>
-          <g fill="#151a3a">{{SKYLINE}}</g>
-          <rect y="330" width="800" height="120" fill="#121428"/><rect y="352" width="800" height="26" fill="#1a2a3a"/><g fill="#7fe3ff" opacity=".45"><path d="M0 365h800" stroke="#7fe3ff" stroke-dasharray="8 22" stroke-width="2"/></g>
-          <text x="22" y="372" fill="#7fe3ff" font-family="monospace" font-size="10" opacity=".7">ROBOT LANE · PEOPLE FIRST</text>
-          <g class="roll"><svg x="0" y="186" width="96" height="175" overflow="visible" class="walk">{{FIG:galbot}}</svg></g>
-          <svg x="560" y="190" width="94" height="171" overflow="visible">{{FIG:aeon}}</svg><rect x="600" y="260" width="70" height="90" rx="6" fill="#1d3550"/><rect x="608" y="270" width="54" height="34" rx="3" fill="#7fe3ff" opacity=".5" class="glow"/>
-          <g class="stroll" fill="#f0c9a6"><circle cx="0" cy="282" r="13"/><path d="M-14 352l3-58q11-10 22 0l3 58z" fill="#a34a5a"/><circle cx="40" cy="290" r="11"/><path d="M28 352l3-48q9-8 18 0l3 48z" fill="#3f6b8a"/></g>
-        </svg></div>
+      {{VIDEO_CITY}}
       <div><p class="mono when">City · 2030 → 2033</p><h3 id="s3">Sharing the pavement.</h3>
         <p class="signal"><span class="mono">Signal today</span>Two robots in the guide already roll on wheeled bases, built for shops, pharmacies and factory inspection rather than stairs.</p>
         <p class="spec-tag">Speculation: in the early 2030s, wheeled humanoids may staff late-night pharmacies and sorting rooms long before legged ones walk the streets. Cities could borrow from cycling: marked lanes, speed limits near schools, a clear ID on every chassis, and one rule above all, people have right of way.</p></div>
     </article>
 
     <article class="scene reveal" data-year="2035" aria-labelledby="s4">
-      <div class="art"><span class="badge">Speculative scene</span>
-        <svg class="sc" viewBox="0 0 800 450" role="img" aria-label="Illustration: a humanoid robot walking on a grey lunar plain beside a habitat dome, with Earth rising over the horizon.">
-          <rect width="800" height="450" fill="#03040c"/>{{STARFIELD}}
-          <g class="rise"><circle cx="620" cy="130" r="58" fill="#2b6cb0"/><path d="M580 110q30-20 60 6t40 40q-30 10-50-6t-50-40z" fill="#4a9d6a" opacity=".9"/><circle cx="620" cy="130" r="58" fill="none" stroke="#7fe3ff" stroke-opacity=".4" stroke-width="5"/></g>
-          <path d="M0 330q200-30 400-6t400-10v136H0z" fill="#5a5a66"/><path d="M0 360q220-24 420 0t380 0v90H0z" fill="#46464f"/>
-          <ellipse cx="160" cy="390" rx="40" ry="8" fill="#3a3a42"/><ellipse cx="520" cy="410" rx="26" ry="6" fill="#3a3a42"/>
-          <path d="M80 338a90 70 0 0 1 180 0z" fill="#c9ccd1"/><path d="M80 338a90 70 0 0 1 180 0" fill="none" stroke="#7fe3ff" stroke-opacity=".5"/><rect x="150" y="310" width="40" height="28" rx="4" fill="#ffd89a" class="glow"/>
-          <g class="moonwalk"><svg x="300" y="176" width="100" height="182" overflow="visible" class="walk">{{FIG:h2}}</svg></g>
-        </svg></div>
+      {{VIDEO_FRONTIER}}
       <div><p class="mono when">Frontier · 2033 → 2035</p><h3 id="s4">Where no one should have to go first.</h3>
         <p class="signal"><span class="mono">Signal today</span>Apollo grew out of work with NASA support (NASA Spinoff, January 2026), and the guide includes open research platforms that labs use to test new walking and balance skills.</p>
         <p class="spec-tag">Speculation: by the mid-2030s, humanoids may be sent ahead of people into disaster zones, nuclear clean-up and lunar habitat preparation, places built for human tools but too dangerous for human bodies. The test of a grounded future is that people still decide where we go and why.</p></div>
@@ -635,11 +587,23 @@ footer a{color:var(--nink)}
   ca.addEventListener('change', cmp); cb.addEventListener('change', cmp);
   $('#cswap').addEventListener('click', () => { [ca.value, cb.value] = [cb.value, ca.value]; cmp(); }); cmp();
 
+  // ---- futures videos: swap the facade for a youtube-nocookie player on click ----
+  $$('.yt').forEach(a => a.addEventListener('click', ev => {
+    if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button) return;
+    ev.preventDefault();
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.id + '?autoplay=1&rel=0&playsinline=1';
+    f.title = a.dataset.title + ' (YouTube video player)';
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.referrerPolicy = 'strict-origin-when-cross-origin'; f.allowFullscreen = true;
+    a.replaceWith(f); f.focus();
+  }));
+
   // ---- reveal + scenes ----
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); } }), { rootMargin: '0px 0px -8% 0px' });
   $$('.reveal').forEach(el => reduced ? el.classList.add('in') : io.observe(el));
   const tyear = $('#tyear');
-  const so = new IntersectionObserver(es => es.forEach(e => { e.target.classList.toggle('play', e.isIntersecting && !reduced); if (e.isIntersecting && e.intersectionRatio > .45) tyear.textContent = e.target.dataset.year; }), { threshold: [0, .45] });
+  const so = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && e.intersectionRatio > .45) tyear.textContent = e.target.dataset.year; }), { threshold: [0, .45] });
   $$('.scene').forEach(s => so.observe(s));
 
   // ---- night sky ----

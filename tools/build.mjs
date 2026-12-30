@@ -17,6 +17,11 @@ const STATUS = { prototype: 'Prototype', pilot: 'Pilot', preorder: 'Preorder', s
 const MOVE = r => r.mobilityLabel || (r.mobility === 'wheels' ? 'Wheels' : 'Legs');
 const FUT = JSON.parse(readFileSync(p('data/futures.json'), 'utf8'));
 const UNV = JSON.parse(readFileSync(p('data/unverified.json'), 'utf8'));
+// Futures videos: each checked via YouTube oEmbed (200), i.ytimg.com thumbnail (200) and the watch page's uploadDate.
+const VIDS = JSON.parse(readFileSync(p('data/videos.json'), 'utf8'));
+const thumb = (v, q = 'maxresdefault') => `https://i.ytimg.com/vi/${v.id}/${q}.jpg`;
+const embed = v => `https://www.youtube-nocookie.com/embed/${v.id}`;
+const watch = v => `https://www.youtube.com/watch?v=${v.id}`;
 const PURPOSE = { home: 'Home', factory: 'Factory', logistics: 'Logistics', research: 'Research', service: 'Retail & service', care: 'Care', inspection: 'Inspection', general: 'General purpose' };
 
 // ---- sources: dedupe by URL, number in order of first use ----
@@ -75,26 +80,27 @@ const ld = { '@context': 'https://schema.org', '@graph': [
     itemListElement: R.map((r, i) => ({ '@type': 'ListItem', position: i + 1, url: BASE + '#' + r.id, name: r.fullName || r.name,
       item: { '@type': 'Product', name: r.fullName || r.name, category: 'Humanoid robot', description: r.summary, url: BASE + '#' + r.id,
         manufacturer: { '@type': 'Organization', name: r.maker }, ...(r.height !== 'not disclosed' ? { height: r.height } : {}), ...(r.weight !== 'not disclosed' ? { weight: r.weight } : {}) } })) },
+  ...VIDS.map(v => ({ '@type': 'VideoObject', '@id': BASE + '#video-' + v.scene, name: v.title, thumbnailUrl: [thumb(v), thumb(v, 'hqdefault')],
+    uploadDate: v.uploadDate, duration: v.duration, embedUrl: embed(v), url: watch(v), isPartOf: { '@id': BASE + '#webpage' } })),
   { '@type': 'FAQPage', '@id': BASE + '#faq', mainEntity: FAQ.map(q => ({ '@type': 'Question', name: q.q, acceptedAnswer: { '@type': 'Answer', text: q.a } })) }
 ] };
 
 let html = readFileSync(p('src/template.html'), 'utf8');
-const rnd = (seed => () => (seed = (seed * 16807) % 2147483647) / 2147483647)(2027);
-const BELT = Array.from({ length: 12 }, (_, i) => `<rect x="${i * 120 + 10}" y="276" width="52" height="24" rx="3" fill="${i % 3 ? '#3f6b8a' : '#ffb37a'}"/>`).join('');
-const SKYLINE = Array.from({ length: 14 }, (_, i) => { const w = 50 + rnd() * 40, x = i * 60 - 10, hh = 120 + rnd() * 170, y = 330 - hh;
-  let win = ''; for (let yy = y + 14; yy < 320; yy += 18) for (let xx = x + 8; xx < x + w - 8; xx += 14) if (rnd() > .55) win += `<rect x="${xx.toFixed(0)}" y="${yy.toFixed(0)}" width="6" height="8" fill="#ffd89a" opacity="${(.3 + rnd() * .6).toFixed(2)}"${rnd() > .8 ? ' class="twinkle"' : ''}/>`;
-  return `<rect x="${x}" y="${y.toFixed(0)}" width="${w.toFixed(0)}" height="${hh.toFixed(0)}"/>${win}`; }).join('');
-const STARFIELD = Array.from({ length: 90 }, () => `<circle cx="${(rnd() * 800).toFixed(0)}" cy="${(rnd() * 320).toFixed(0)}" r="${(rnd() * 1.2 + .3).toFixed(2)}" fill="#fff"${rnd() > .7 ? ' class="twinkle"' : ''} opacity="${(.4 + rnd() * .6).toFixed(2)}"/>`).join('');
 const CLASSES = FUT.map(c => `<article class="cl reveal"><p class="mono" style="color:var(--warm);margin:0">Speculative trajectory</p><h3>${esc(c.title)}</h3><p class="who">Today: ${c.who.map(id => { const r = R.find(x => x.id === id); return `<a href="#${id}">${esc(r.fullName)}</a>`; }).join(', ')}</p><ol>${c.steps.map(([y, t]) => `<li><b>${esc(y)}</b>${esc(t)}</li>`).join('')}</ol></article>`).join('\n');
 const UNVERIFIED = UNV.map(esc).join(' ');
-const fill = { LINEUP: lineup, BELT, SKYLINE, STARFIELD, CLASSES, UNVERIFIED, CARDS: cards, SOURCES: srcList, FAQ: faqHtml, OPTIONS: options, HUMAN: human(170), TODAY: today,
+// click-to-play facade: a plain link to YouTube that the page script swaps for a youtube-nocookie iframe on click
+const VIDEO = Object.fromEntries(VIDS.map(v => ['VIDEO_' + v.scene.toUpperCase(), `<figure class="art vid">
+        <a class="yt" href="${watch(v)}" data-id="${v.id}" data-title="${esc(v.title)}" aria-label="Play video: ${esc(v.title)} (${esc(v.channel)}, loads YouTube)">
+          <img src="${thumb(v, 'hqdefault')}" srcset="${thumb(v, 'hqdefault')} 480w, ${thumb(v)} 1280w" sizes="(min-width:980px) 640px, 100vw" alt="" width="480" height="360" loading="lazy" decoding="async">
+          <span class="yt-btn" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3S12.8.3 7.5 1.7a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#e11d2a"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></span>
+        </a>
+        <figcaption><span class="mono">Real footage today</span>“${esc(v.title)}”, ${esc(v.channel)}, ${v.uploadDate.slice(0, 4)}. <a href="${watch(v)}" rel="noopener" target="_blank">Watch on YouTube<span class="sr"> (opens in a new tab)</span></a></figcaption>
+      </figure>`]));
+const fill = { ...VIDEO, LINEUP: lineup, CLASSES, UNVERIFIED, CARDS: cards, SOURCES: srcList, FAQ: faqHtml, OPTIONS: options, HUMAN: human(170), TODAY: today,
   JSONLD: `<script type="application/ld+json">\n${JSON.stringify(ld).replace(/</g, '\\u003c')}\n</script>`,
   DATA: JSON.stringify(R.map(r => ({ id: r.id, name: r.fullName || r.name, maker: r.maker, country: r.country, height: r.height, weight: r.weight, h: r._h, hKnown: r._hKnown,
     mobility: MOVE(r), purpose: (r.purpose || []).map(x => PURPOSE[x] || x).join(', '), status: STATUS[r.status] || r.status, price: r.price || 'not disclosed' }))).replace(/</g, '\\u003c'),
   ...Object.fromEntries(Object.entries(stats).map(([k, v]) => ['N_' + k.toUpperCase(), v])) };
-// scene figures: {{FIG:id:scale}} placeholders inside the template's scene SVGs
-let sc = 0;
-html = html.replace(/\{\{FIG:(\w+)\}\}/g, (_, id) => fig(R.find(r => r.id === id), 'sc' + (++sc)).replace('role="img"', 'aria-hidden="true"'));
 html = html.replace(/\{\{(\w+)\}\}/g, (m, k) => k in fill ? fill[k] : m);
 writeFileSync(p('index.html'), html);
 
@@ -111,6 +117,8 @@ ${R.map(r => `- **${r.fullName || r.name}** (${r.maker}, ${r.country}): height $
 ## Futures (speculative)
 
 - Home companions, factory and logistics workers, wheeled mobile manipulators, research platforms, and care and service robots are each given a speculative 2027–2035 trajectory on the page: ${BASE}#futures
+- Real footage behind the four future scenes (home, factory, city, frontier), embedded on the page as click-to-play YouTube videos:
+${VIDS.map(v => `  - ${v.scene}: "${v.title}", ${v.channel}, ${v.uploadDate.slice(0, 4)}: ${watch(v)}`).join('\n')}
 - How humans and humanoids might share homes, work and cities: ${BASE}#sharing
 - Staying grounded alongside a new kind of body (ties to Grounded 2027, https://akventurecorp.github.io/grounded2027/): ${BASE}#grounded
 
